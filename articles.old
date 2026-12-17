@@ -1,0 +1,184 @@
+
+[
+  {
+    "title": "Thank you for all, manual recon",
+    "slug": "Thank-you-for-all-manual-recon",
+    "path": "articulos/Thank-you-for-all-manual-recon/index.html"
+  },
+  {
+    "title": "Analizando redes WiFi (segunda parte)",
+    "slug": "analizando-redes-wifi-segunda-parte",
+    "path": "articulos/analizando-redes-wifi-segunda-parte/index.html"
+  },
+  {
+    "title": "Analizando redes WiFi",
+    "slug": "analizando-redes-wifi",
+    "path": "articulos/analizando-redes-wifi/index.html"
+  },
+  {
+    "title": "APKs que no son lo que parecen",
+    "slug": "apks-que-no-son-lo-que-parecen",
+    "path": "articulos/apks-que-no-son-lo-que-parecen/index.html"
+  },
+  {
+    "title": "Bypass de Certificate Pinning",
+    "slug": "bypass-de-certificate-pinning",
+    "path": "articulos/bypass-de-certificate-pinning/index.html"
+  },
+  {
+    "title": "Conexión WiFi desde un terminal de Linux",
+    "slug": "conexion-wifi-desde-un-terminal-de-linux",
+    "path": "articulos/conexion-wifi-desde-un-terminal-de-linux/index.html"
+  },
+  {
+    "title": "Creando un túnel SSH",
+    "slug": "creando-un-tunel-ssh",
+    "path": "articulos/creando-un-tunel-ssh/index.html"
+  },
+  {
+    "title": "Crear un punto de acceso con hostapd y dnsmasq",
+    "slug": "crear-un-punto-de-acceso-con-hostapd-y-dnsmasq",
+    "path": "articulos/crear-un-punto-de-acceso-con-hostapd-y-dnsmasq/index.html"
+  },
+  {
+    "title": "Crear un punto de acceso con Netsh en Windows",
+    "slug": "crear-un-punto-de-acceso-con-netsh-en-windows",
+    "path": "articulos/crear-un-punto-de-acceso-con-netsh-en-windows/index.html"
+  },
+  {
+    "title": "De proxy en proxy con Proxychains",
+    "slug": "de-proxy-en-proxy-con-proxychains",
+    "path": "articulos/de-proxy-en-proxy-con-proxychains/index.html"
+  },
+  {
+    "title": "Dot Dot Semicolon RCE",
+    "slug": "dot-dot-semicolon-rce",
+    "path": "articulos/dot-dot-semicolon-rce/index.html"
+  },
+  {
+    "title": "Dumpeo Dumpeo",
+    "slug": "dumpeo-dumpeo",
+    "path": "articulos/dumpeo-dumpeo/index.html"
+  },
+  {
+    "title": "Eres un APK muy malo",
+    "slug": "eres-un-apk-muy-malo",
+    "path": "articulos/eres-un-apk-muy-malo/index.html"
+  },
+  {
+    "title": "Free Insecure WiFi Zone",
+    "slug": "free-insecure-wifi-zone",
+    "path": "articulos/free-insecure-wifi-zone/index.html"
+  },
+  {
+    "title": "Haciendo hacking a un DNS",
+    "slug": "haciendo-un-hacking-a-un-dns",
+    "path": "articulos/haciendo-un-hacking-a-un-dns/index.html"
+  },
+  {
+    "title": "Hardening y configuración de SSH",
+    "slug": "hardening-y-configuracion-de-ssh",
+    "path": "articulos/hardening-y-configuracion-de-ssh/index.html"
+  },
+  {
+    "title": "Help me, I'm blind XSS",
+    "slug": "help-me-im-blind-xss",
+    "path": "articulos/help-me-im-blind-xss/index.html"
+  },
+  {
+    "title": "Highway to Shell",
+    "slug": "highway-to-shell",
+    "path": "articulos/highway-to-shell/index.html"
+  },
+  {
+    "title": "JavaScript, I love you",
+    "slug": "javascript-i-love-you",
+    "path": "articulos/javascript-i-love-you/index.html"
+  },
+  {
+    "title": "Jugando con Google Dorks",
+    "slug": "jugando-con-google-dorks",
+    "path": "articulos/jugando-con-google-dorks/index.html"
+  },
+  {
+    "title": "Me prestas tu CPU, quiero bitcoins",
+    "slug": "me-prestas-tu-cpu-quiero-bitcoins",
+    "path": "articulos/me-prestas-tu-cpu-quiero-bitcoins/index.html"
+  },
+  {
+    "title": "Mi primer test de intrusión: test interno",
+    "slug": "mi-primer-test-de-intrusion-test-interno",
+    "path": "articulos/mi-primer-test-de-intrusion-test-interno/index.html"
+  },
+  {
+    "title": "No solo de Google vive el hacking",
+    "slug": "no-solo-de-google-vive-el-hacking",
+    "path": "articulos/no-solo-de-google-vive-el-hacking/index.html"
+  },
+  {
+    "title": "Peticiones DNS a la fuga (primera parte)",
+    "slug": "peticiones-dns-a-la-fuga-primera-parte",
+    "path": "articulos/peticiones-dns-a-la-fuga-primera-parte/index.html"
+  },
+  {
+    "title": "Peticiones DNS a la fuga (segunda parte)",
+    "slug": "peticiones-dns-a-la-fuga-segunda-parte",
+    "path": "articulos/peticiones-dns-a-la-fuga-segunda-parte/index.html"
+  },
+  {
+    "title": "Phishingoneando por Internet",
+    "slug": "phishingoneando-por-internet",
+    "path": "articulos/phishingoneando-por-internet/index.html"
+  },
+  {
+    "title": "Prepárate Malware: aquí viene el forense",
+    "slug": "preparate-malware-aqui-viene-el-forense",
+    "path": "articulos/preparate-malware-aqui-viene-el-forense/index.html"
+  },
+  {
+    "title": "Programación insegura: XSS",
+    "slug": "programacion-insegura-xss",
+    "path": "articulos/programacion-insegura-xss/index.html"
+  },
+  {
+    "title": "Qué vulnerabilidades tiene tu Windows: Windows Exploit Suggester",
+    "slug": "que-vulnerabilidades-tiene-tu-windows-windows-exploit-suggester",
+    "path": "articulos/que-vulnerabilidades-tiene-tu-windows-windows-exploit-suggester/index.html"
+  },
+  {
+    "title": "Servidor VPN en nuestra Raspberry Pi",
+    "slug": "servidor-vpn-en-nuestra-raspberry-pi",
+    "path": "articulos/servidor-vpn-en-nuestra-raspberry-pi/index.html"
+  },
+  {
+    "title": "¿Tienes un NAS? Pues mira esto",
+    "slug": "tienes-un-nas-pues-mira-esto",
+    "path": "articulos/tienes-un-nas-pues-mira-esto/index.html"
+  },
+  {
+    "title": "To EventListener, from postMessage",
+    "slug": "to-eventlistener-from-postmessage",
+    "path": "articulos/to-eventlistener-from-postmessage/index.html"
+  },
+  {
+    "title": "Tu DNS, mi DNS",
+    "slug": "tu-dns-mi-dns",
+    "path": "articulos/tu-dns-mi-dns/index.html"
+  },
+  {
+    "title": "Vishing: vigila quién llama",
+    "slug": "vishing-vigila-quien-llama",
+    "path": "articulos/vishing-vigila-quien-llama/index.html"
+  },
+  {
+    "title": "WiFi, WiFi, WiFi: Jammering",
+    "slug": "wifi-wifi-wifi-jammering",
+    "path": "articulos/wifi-wifi-wifi-jammering/index.html"
+  },
+  {
+    "title": "Zerocopter Vulnerability Listing",
+    "slug": "zerocopter-vulnerability-listing",
+    "path": "articulos/zerocopter-vulnerability-listing/index.html"
+  }
+]
+

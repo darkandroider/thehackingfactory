@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)https://thehackingfactory.com/analizando-redes-wifi -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="A/kargTFyk8MR5ueravczef/wIlTkbVk1qXQesp39nV+xNECPdLBVeYffxrM8TmZT6RArWGQVCJ0LRivD7glcAUAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZS5jb206NDQzIiwiZmVhdHVyZSI6IkRpc2FibGVUaGlyZFBhcnR5U3RvcmFnZVBhcnRpdGlvbmluZzIiLCJleHBpcnkiOjE3NDIzNDIzOTksImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://thehackingfactory.com/analizando-redes-wifi">
+
+<title>Analizando redes wifi (Primera parte) – TheHackingFactory</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net/">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed" href="https://thehackingfactory.com/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed de los comentarios" href="https://thehackingfactory.com/comments/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Comentario Analizando redes wifi (Primera parte) del feed" href="https://thehackingfactory.com/analizando-redes-wifi/feed">
+<script type="text/javascript" async="" charset="utf-8" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/recaptcha__es.js.descarga" crossorigin="anonymous" integrity="sha384-cJI2QquWDOdrA+jmH2bImwHGGpArvc9wVfQ/K6I8KUlCpwEXzP8aFbQ7HpKJ4Lt8"></script><script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/thehackingfactory.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.6.2"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/style.min.css" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="apss-font-awesome-four-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-frontend-css-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/frontend.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-font-opensans-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/css" type="text/css" media="all">
+<link rel="stylesheet" id="cookie-law-bar-css-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/cookie-law-bar.css" type="text/css" media="all">
+<link rel="stylesheet" id="pique-style-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/style.css" type="text/css" media="screen">
+<link rel="stylesheet" id="pique-fonts-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/css(1)" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/font-awesome(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="genericons-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/genericons.css" type="text/css" media="all">
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/jquery.min.js.descarga" id="jquery-core-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/jquery-migrate.min.js.descarga" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/cookie-law-bar.js.descarga" id="cookie-law-bar-js-js"></script>
+<link rel="https://api.w.org/" href="https://thehackingfactory.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://thehackingfactory.com/wp-json/wp/v2/posts/1627"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thehackingfactory.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.6.2">
+<link rel="canonical" href="https://thehackingfactory.com/analizando-redes-wifi">
+<link rel="shortlink" href="https://thehackingfactory.com/?p=1627">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fanalizando-redes-wifi">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fanalizando-redes-wifi&amp;format=xml">
+	<style type="text/css">
+		</style>
+			<style type="text/css">
+					#masthead .site-branding .site-title a,
+			#masthead .site-branding .site-description  {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+			}
+				</style>
+		<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("https://darkandroider.github.io/thehackingfactory/assets/img/matrix-azul.jpg"); background-position: center center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
+</style>
+	<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-32x32.png" sizes="32x32">
+<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-180x180.png">
+<meta name="msapplication-TileImage" content="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-270x270.png">
+<script src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/wp-emoji-release.min.js.descarga" defer=""></script></head>
+
+<body class="post-template-default single single-post postid-1627 single-format-standard custom-background">
+<div id="page" class="hfeed site">
+
+	<a class="skip-link screen-reader-text" href="https://thehackingfactory.com/analizando-redes-wifi#content">Saltar al contenido</a>
+
+	<header id="masthead" class="site-header" role="banner" style="height: 443.188px;">
+
+						<a class="pique-header" href="https://thehackingfactory.com/" rel="home">
+					<img width="1400" height="400" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/wifi-640404_1920-1400x400.jpg" class="attachment-pique-header size-pique-header wp-post-image" alt="" id="pique-header-image" decoding="async" fetchpriority="high">				</a>
+					
+		<div class="site-branding">
+						<h1 class="site-title"><a href="https://thehackingfactory.com/" title="TheHackingFactory" rel="home">TheHackingFactory</a></h1>
+			<p class="site-description">Sitio donde aprender un poco de hacking y seguridad.</p>
+		</div><!-- .site-branding -->
+
+				<div id="site-navigation-wrapper">
+			<nav id="site-navigation" class="main-navigation" role="navigation">
+				<div class="menu-menu-principal-container"><ul id="primary-menu" class="menu nav-menu" aria-expanded="false"><li id="menu-item-10" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li id="menu-item-11" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a>
+<ul class="sub-menu">
+	<li id="menu-item-1117" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1117"><a href="https://thehackingfactory.com/category/wifi">Wifi</a></li>
+	<li id="menu-item-1119" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1119"><a href="https://thehackingfactory.com/category/herramientas">Herramientas</a></li>
+	<li id="menu-item-1118" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1118"><a href="https://thehackingfactory.com/category/hardening">Hardening</a></li>
+	<li id="menu-item-1120" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1120"><a href="https://thehackingfactory.com/category/windows">Windows</a></li>
+	<li id="menu-item-1817" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1817"><a href="https://thehackingfactory.com/category/dns">DNS</a></li>
+	<li id="menu-item-1818" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1818"><a href="https://thehackingfactory.com/category/dispositivos-moviles">Dispositivos Móviles</a></li>
+</ul>
+</li>
+<li id="more-menu" class="menu-item menu-item-has-children" style=""><a href="https://thehackingfactory.com/analizando-redes-wifi#"><span class="screen-reader-text">More</span></a><ul class="sub-menu"></ul></li></ul></div>			</nav><!-- #site-navigation -->
+		</div>
+		
+	</header><!-- #masthead -->
+
+	<div id="content" class="site-content">
+
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+
+		
+			
+<article id="post-1627" class="post-1627 post type-post status-publish format-standard has-post-thumbnail hentry category-wifi tag-linux tag-wifi">
+	<header class="entry-header">
+		<time class="entry-date published" datetime="2016-11-11T21:07:47+01:00">11 noviembre, 2016</time><time class="updated" datetime="2017-02-20T15:57:29+01:00">20 febrero, 2017</time> por <a class="url fn n" href="https://www.linkedin.com/in/roberto-fernandez-darkandroider/" target="_blank" rel="noopener noreferrer">darko</a><!-- .entry-meta -->
+		<h1 class="entry-title">Analizando redes wifi (Primera parte)</h1>	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<p>Hoy en día, la tecnología avanza demasiado rápido y con esto, nuestra dependencia de estar conectados en todo momento. Es por eso que nos encontramos redes wifi por casi todas partes: centros comerciales, restaurantes, aviones, autobuses…. . Desde el punto de vista de un usuario de a pie, estas redes parecen todas iguales, pero no es así, ya que cada una tiene sus características.</p>
+<p>En este artículo vamos a comprobar, de manera un poco básica, los tipos de configuración de las redes wifi a los que nos podemos enfrentar, sus debilidades y demás características.</p>
+<h1>REQUISITOS</h1>
+<p>Los requisitos para seguir este artículo con un ordenador son los siguientes:</p>
+<ul>
+<li><strong>Distribución Linux</strong> (en este artículo hemos utilizado ParrotSec).</li>
+<li><strong>Antena Wifi con chipset RT2870/RT3070</strong> (en este caso hemos utilizado una antena ALFA AWUS036NH).</li>
+</ul>
+<h1>EXPLORANDO EL CIELO</h1>
+<p>Estamos aburridos y queremos echar un vistazo a las redes wifi que tenemos alrededor (por ejemplo, en casa). Arrancamos el ordenador, enchufamos la tarjeta wifi y empezamos con la faena. Comprobaremos las interfaces inalámbricas disponibles con el comando <em>ifconfig</em> y nos fijaremos en que aparezca la interfaz <em>wlan0</em> que es la tarjeta que hemos enchufado (o <em>wlan1</em> en el caso de que ya tuvieramos una):</p>
+<p><img decoding="async" class="size-full wp-image-1629 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_1.png" alt="thf_wifi_1" width="658" height="412" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_1.png 658w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_1-300x188.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_1-319x200.png 319w" sizes="(max-width: 658px) 100vw, 658px"></p>
+<p>Pondremos nuestra tarjeta <em>wlan0</em> en modo monitor para poder escuchar el espacio aéreo y ver las redes que están a nuestro alcance. Esto lo haremos con la suite de seguridad <em>aircrack. </em>En ella encontraremos las siguientes herramientas:</p>
+<ul>
+<li><strong>airmon-ng</strong>: herramienta para poner la tarjeta en modo monitor o modo gestionado.</li>
+<li><strong>airodump-ng</strong>: herramienta para capturar paquetes 802.11 .</li>
+<li><strong>aireplay-ng</strong>: herramienta para inyectar paquetes 802.11 .</li>
+<li><strong>aircrack-ng: </strong>herramienta para crackear claves WEP/WPA/WPA2-PSK.</li>
+<li><strong>airdecap-ng</strong>: herramienta para descifrar archivos que tengan cifrado WEP/WPA/WPA2.</li>
+</ul>
+<p>Pondremos la tarjeta en modo monitor a través del comando<em> airmon-ng</em>:</p>
+<p><img decoding="async" class="size-full wp-image-1630 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_2.png" alt="thf_wifi_2" width="658" height="412" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_2.png 658w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_2-300x188.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_2-319x200.png 319w" sizes="(max-width: 658px) 100vw, 658px"></p>
+<p>Observamos que al ejecutar el comando, se detalla en la última línea que la interfaz inalámbrica se ha levantado en modo monitor en <em>wlan0mon</em>. El mensaje que aparece en el medio nos detalla que existen tres procesos que pueden causar problemas y afectar a la funcionalidad de <em>aircrack</em>. Tenemos la opción de eliminar esos procesos si lo necesitamos, a través del comando <em>airmon-ng check kill</em> como vemos en la siguiente imagen:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1631 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_3.png" alt="thf_wifi_3" width="658" height="412" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_3.png 658w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_3-300x188.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_3-319x200.png 319w" sizes="(max-width: 658px) 100vw, 658px"></p>
+<p>Con la tarjeta ya en modo monitor, comenzaremos a escuchar los paquetes a través de la ejecución del comando <em>airodump-ng wlan0mon</em>:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1632 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_4.png" alt="thf_wifi_4" width="658" height="135" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_4.png 658w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_4-300x62.png 300w" sizes="(max-width: 658px) 100vw, 658px"></p>
+<p>Este comando limpiará la pantalla y comenzarán a aparecer todas las redes wifi disponibles a nuestro alrededor:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1647 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_escaneo.png" alt="thf_wifi_escaneo" width="795" height="494" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo.png 795w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo-300x186.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo-768x477.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo-322x200.png 322w" sizes="(max-width: 795px) 100vw, 795px"></p>
+<p>Pero, ¿que son todos esos campos?. Tranquilos, lo explicaremos a continuación.</p>
+<h1>DETALLANDO LOS CAMPOS</h1>
+<p>Vamos a explicar cada uno de los campos que aparecen en la búsqueda de redes wifi. Los campos que se van a explicar son los que se muestran en la imagen siguiente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1666 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_escaneo_2.png" alt="thf_wifi_escaneo_2" width="795" height="494" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo_2.png 795w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo_2-300x186.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo_2-768x477.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_escaneo_2-322x200.png 322w" sizes="(max-width: 795px) 100vw, 795px"></p>
+<h2>BSSID</h2>
+<p>El campo BSSID se corresponde con la direccion MAC del dispositivo. Esta dirección está formada por seis pares de caracteres en hexadecimal separados por dos puntos (XX:XX:XX:XX:XX:XX). Los tres primeros pares representan a la marca del dispositivo y los últimos tres pares son únicos para identificar a ese dispositivo:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1635 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_7.png" alt="thf_wifi_7" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_7.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_7-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_7-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_7-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>PWR</h2>
+<p>Se corresponde con la potencia de la señal de la red wifi. Al ser valores negativos, cuanto más grande sea el número, menos señal de la red wifi:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1636 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_8.png" alt="thf_wifi_8" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_8.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_8-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_8-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_8-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>BEACONS</h2>
+<p>Los routers de las redes wifi se dan a conocer a los dispositivos de la zona enviando paquetes de forma periódica, denominados Beacons, en los que se encuentra toda la información de la red wifi. Debido a&nbsp; esto, cuando activamos el wifi por ejemplo en el móvil, aparecerán todas las redes wifi disponibles:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1637 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_9.png" alt="thf_wifi_9" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_9.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_9-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_9-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_9-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>DATA</h2>
+<p>Este campo representa el número de paquetes capturados que han sido emitidos entre la red wifi y los dispositivos que encuentren conectados a ella. Si no se capturan datos significa que no existen dispositivos conectados o que no están generan tráfico:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1638 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_10.png" alt="thf_wifi_10" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_10.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_10-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_10-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_10-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>CH</h2>
+<p>Este campo simplemente indica el canal por el que está emitiendo esa red wifi:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1640 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_12.png" alt="thf_wifi_12" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_12.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_12-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_12-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_12-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<p>Las redes wifi emiten a través de un canal entre 1 y 13. Dependiendo del país en el que estemos, para la frecuencia de 2,4 GHz, se podrán utilizar sólo ciertos canales. A continuación se lista un ejemplo:</p>
+<ul>
+<li>EEUU: canales entre 1 y 11.</li>
+<li>Israel: canales entre 3 y 9.</li>
+<li>Japón: canales entre 1 y 14.</li>
+</ul>
+<h2>MB</h2>
+<p>Velocidad máxima soportada por el punto de acceso. Dependiendo del valor que tenga será un tipo de red&nbsp; otro:</p>
+<ul>
+<li><abbr title="Megabyte">MB</abbr> = 11 entonces la red se corresponde con 802.11b</li>
+<li><abbr title="Megabyte">MB</abbr> = 22 entonces la red se corresponde con 802.11b+</li>
+<li>MB &gt;= 54 entonces la red se corresponde con 802.11g. La presencia de una <em>e</em> indica que la red tiene habilitado QoS y el <em>punto</em> representa preámbulo corto.</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1641 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_13.png" alt="thf_wifi_13" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_13.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_13-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_13-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_13-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>ENC</h2>
+<p>La mayoría de las redes inalámbricas se encuentran protegidas mediante el cifrado de las comunicaciones con sus dispositivos. Dependiendo del cifrado que dispongan, apareceran en este campo uno u otro. Tenemos los siguientes tipos:</p>
+<ul>
+<li><strong>WEP</strong>: antiguo e inseguro. Casi no existen redes con este cifrado.</li>
+<li><strong>WPA</strong>: evolución de WEP. Antiguo y poco seguro.</li>
+<li><strong>WPA2</strong>: evolución de WPA. El más moderno y el más seguro.</li>
+<li><strong>OPN</strong>: totalmente abierto. No dispone de ningun tipo de seguridad.</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1642 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_14.png" alt="thf_wifi_14" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_14.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_14-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_14-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_14-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>CIPHER</h2>
+<p>Este campo detalla el cifrado de seguridad utilizado para cifrar las conexiones de forma que aunque sean interceptadas, no sea posible descubrir su contenido. Existen dos tipos:</p>
+<ul>
+<li><strong>TKIP</strong>: cifrado de seguridad que utilizan algunas redes WPA.</li>
+<li><strong>CCMP</strong>: cifrado de seguridad utilizado por las redes WPA/WPA2 que surge como una evolución de TKIP. Es el más seguro hoy en día y el más utilizado.</li>
+</ul>
+<p>En la siguiente imagen se observa que no se ha descubierto ninguna red wifi con cifrado TKIP:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1643 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_15.png" alt="thf_wifi_15" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_15.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_15-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_15-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_15-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>AUTH</h2>
+<p>Este campo indica el tipo de autenticación requerido para conectarse a la red wifi. Existen los siguientes tipos:</p>
+<ul>
+<li><strong>PSK</strong>: autenticación mediante clave precompartida. Es la que se da en la mayoría de los routers caseros.</li>
+<li><strong>MGT</strong>: autenticación mediante usuario y contraseña. Se suele dar en redes wifi empresariales.</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1644 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_16.png" alt="thf_wifi_16" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_16.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_16-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_16-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_16-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>ESSID</h2>
+<p>Este último campo se corresponde con el nombre de la red wifi establecido en la configuración del router:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1645 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_17.png" alt="thf_wifi_17" width="906" height="401" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_17.png 906w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_17-300x133.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_17-768x340.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_17-452x200.png 452w" sizes="(max-width: 906px) 100vw, 906px"></p>
+<h2>STATION</h2>
+<p>Este campo representa cualquier dispositivo que se encuentre conectado a la red wifi identificada por el campo BSSID:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1667 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_20.png" alt="thf_wifi_20" width="851" height="340" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_20.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_20-300x120.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_20-768x307.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_20-501x200.png 501w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<h2>RATE</h2>
+<p>En este campo se muestran dos números separados por un guión. El primer número indica la última velocidad de los datos desde cliente al punto de acceso. El segundo número es al contrario, la velocidad de los datos desde el punto de acceso hacia el cliente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1668 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_21.png" alt="thf_wifi_21" width="851" height="340" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_21.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_21-300x120.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_21-768x307.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_21-501x200.png 501w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<h2>LOST</h2>
+<p>Aquí se muestra el número de paquetes perdidos en el intervalo de los últimos 10 segundos:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1670 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_22.png" alt="thf_wifi_22" width="851" height="340" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_22.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_22-300x120.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_22-768x307.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_22-501x200.png 501w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<h2>FRAMES</h2>
+<p>Este campo indica el número de paquetes enviados por el cliente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1669 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_23.png" alt="thf_wifi_23" width="851" height="340" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_23.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_23-300x120.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_23-768x307.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_23-501x200.png 501w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<h2>PROBE</h2>
+<p>Este campo muestra los puntos de acceso a los que se está intentando conectar el dispositivo, que suelen ser puntos de acceso a los que ya se ha conectado y tiene almacenados:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1671 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_24.png" alt="thf_wifi_24" width="851" height="340" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_24.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_24-300x120.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_24-768x307.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_24-501x200.png 501w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<h1>Información adicional</h1>
+<p>También podemos obtener información adicional del router del punto de acceso con los parámetros –wps y –manufacture. La forma de ejecutarlo sería la siguiente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1651 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_18.png" alt="thf_wifi_18" width="650" height="120" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_18.png 650w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_18-300x55.png 300w" sizes="(max-width: 650px) 100vw, 650px"></p>
+<p>Los nuevos campos aparecerán como muestra la imagen:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1652 aligncenter" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/THF_WIFI_19.png" alt="thf_wifi_19" width="851" height="229" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_19.png 851w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_19-300x81.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_19-768x207.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_WIFI_19-743x200.png 743w" sizes="(max-width: 851px) 100vw, 851px"></p>
+<p>La información mostrada se detalla a continuación.</p>
+<h2>WPS</h2>
+<p>Si el router de la red inalámbica dispone de configuración WPS se mostrará en este campo. La configuración WPS permite conectarse a la red inalámbrica de forma rápida a través de un código numérico. A través de esta configuración es posible llevar a cabo ataques de fuerza bruta para intentar averiguar el código WPS ya que muchos routers tienen un código WPS por defecto.</p>
+<p>El campo WPS se puede mostrar de varias formas:</p>
+<ul>
+<li>1.0</li>
+<li>1.0 LAB, DISP</li>
+<li>1.0 LAB, DISP, PBC</li>
+<li>1.0 ETHER, LAB, PBC</li>
+</ul>
+<p>El primer valor se corresponde con la versión de WPS utilizada. Adicionalmente se van añadiendo los métodos de configuración que serían los siguientes:</p>
+<ul>
+<li>USB = USB method</li>
+<li>ETHER = Ethernet</li>
+<li>LAB = Label</li>
+<li>DISP = Display</li>
+<li>EXTNFC = External NFC</li>
+<li>INTNFC = Internal NFC</li>
+<li>NFCINTF = NFC Interface</li>
+<li>PBC = Push Button</li>
+<li>KPAD = &nbsp;Keypad</li>
+</ul>
+<h2>MANUFACTURER</h2>
+<p>Se detalla en este campo la marca del router que dispone la red wifi. A través de este campo es posible localizar una vulnerabilidad para ese modelo de router y ejecutar un exploit para obtener acceso.</p>
+<p>En las siguientes partes del artículo veremos técnicas que podemos llevar a cabo durante una auditoría.</p>
+<p>Saludos.</p>
+<p>“Don’t give up. Great things take time”.</p>
+<div class="apss-social-share apss-theme-4 clearfix ">
+				<div class="apss-twitter apss-single-icon">
+					<a rel="nofollow" href="https://twitter.com/intent/tweet?text=Analizando%20redes%20wifi%20%28Primera%20parte%29&amp;url=https://thehackingfactory.com/analizando-redes-wifi&amp;" title="Compartir en Twitter" target="_blank">
+						<div class="apss-icon-block clearfix">
+							<i class="fab fa-twitter"></i>
+							<span class="apss-social-text">Compartir en Twitter</span><span class="apss-share">Tweet</span>
+						</div>
+											</a>
+				</div>
+								<div class="apss-linkedin apss-single-icon">
+					<a rel="nofollow" title="Compartir en Linkedin" target="_blank" href="http://www.linkedin.com/sharing/share-offsite/?url=https://thehackingfactory.com/analizando-redes-wifi">
+						<div class="apss-icon-block clearfix"><i class="fab fa-linkedin"></i>
+							<span class="apss-social-text">Compartir en Linkedin</span>
+							<span class="apss-share">Compartir</span>
+						</div>
+					</a>
+				</div>
+				</div>			</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="cat-links">Publicado en <a href="https://thehackingfactory.com/category/wifi" rel="category tag">Wifi</a></span><span class="tags-links">Etiquetado <a href="https://thehackingfactory.com/tag/linux" rel="tag">Linux</a>, <a href="https://thehackingfactory.com/tag/wifi" rel="tag">Wifi</a></span>	</footer><!-- .entry-footer -->
+</article><!-- #post-## -->
+
+			
+	<nav class="navigation post-navigation" aria-label="Entradas">
+		<h2 class="screen-reader-text">Navegación de entradas</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://thehackingfactory.com/haciendo-hacking-a-un-dns" rel="prev"><span>Anterior</span> Haciendo hacking a un DNS</a></div><div class="nav-next"><a href="https://thehackingfactory.com/analizando-redes-wifi-segunda-parte" rel="next"><span>Siguiente</span> Analizando redes wifi (Segunda parte)</a></div></div>
+	</nav>
+			
+<div id="comments" class="comments-area">
+
+	
+	
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Deja una respuesta <small><a rel="nofollow" id="cancel-comment-reply-link" href="https://thehackingfactory.com/analizando-redes-wifi#respond" style="display:none;">Cancelar la respuesta</a></small></h3><form action="https://thehackingfactory.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate=""><p class="comment-notes"><span id="email-notes">Tu dirección de correo electrónico no será publicada.</span> <span class="required-field-message">Los campos obligatorios están marcados con <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comentario <span class="required">*</span></label> <textarea autocomplete="new-password" id="comment" name="db85c8ab68" cols="45" rows="8" maxlength="65525" required=""></textarea><textarea id="aa86ff0bccc09fa376a524d2dda10f6a" aria-label="hp-comment" aria-hidden="true" name="comment" autocomplete="new-password" style="padding:0 !important;clip:rect(1px, 1px, 1px, 1px) !important;position:absolute !important;white-space:nowrap !important;height:1px !important;width:1px !important;overflow:hidden !important;" tabindex="-1"></textarea><script data-noptimize="">document.getElementById("comment").setAttribute( "id", "aa86ff0bccc09fa376a524d2dda10f6a" );document.getElementById("db85c8ab68").setAttribute( "id", "comment" );</script></p><p class="comment-form-author"><label for="author">Nombre <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required=""></p>
+<p class="comment-form-email"><label for="email">Correo electrónico <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required=""></p>
+<p class="comment-form-url"><label for="url">Web</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url"></p>
+<div class="gglcptch gglcptch_v2"><div id="gglcptch_recaptcha_164696510" class="gglcptch_recaptcha"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-wzi0lqkrlhc1" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/anchor.html"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/saved_resource(1).html"></iframe></div>
+				<noscript>
+					<div style="width: 302px;">
+						<div style="width: 302px; height: 422px; position: relative;">
+							<div style="width: 302px; height: 422px; position: absolute;">
+								<iframe src="https://www.google.com/recaptcha/api/fallback?k=6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5" frameborder="0" scrolling="no" style="width: 302px; height:422px; border-style: none;"></iframe>
+							</div>
+						</div>
+						<div style="border-style: none; bottom: 12px; left: 25px; margin: 0px; padding: 0px; right: 25px; background: #f9f9f9; border: 1px solid #c1c1c1; border-radius: 3px; height: 60px; width: 300px;">
+							<input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px !important; height: 40px !important; border: 1px solid #c1c1c1 !important; margin: 10px 25px !important; padding: 0px !important; resize: none !important;">
+						</div>
+					</div>
+				</noscript></div><p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Publicar el comentario"> <input type="hidden" name="comment_post_ID" value="1627" id="comment_post_ID">
+<input type="hidden" name="comment_parent" id="comment_parent" value="0">
+</p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>Δ<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="1729603935940"><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo" style="background-image: url(&#39;https://darkandroider.github.io/thehackingfactory/assets/img/cropped-cropped-TheHackingFactoryAzul.png&#39;)">
+
+			<div id="tertiary" class="widget-area footer-widget-area" role="complementary">
+				    <div id="widget-area-2" class="widget-area">
+		        <aside id="text-3" class="widget widget_text"><h2 class="widget-title">¿Quienes somos?</h2>			<div class="textwidget"><div style="width:100%;height:200px;float:left;padding-right:50px;"><img src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/9ff48bbe3cc7b8af20e8fe1567798630.png" width="25%"> Darko: Entusiasta de la informática y en especial de la seguridad informática que considero mi principal motivación lo que me lleva a querer aprender más y más. </div>
+<div style="width:100%;height:300px;float:left;padding-right:50px;padding-top:50px;">
+</div>
+</div>
+		</aside><aside id="search-2" class="widget widget_search"><h2 class="widget-title">Buscador</h2><form role="search" method="get" class="search-form" action="https://thehackingfactory.com/">
+				<label>
+					<span class="screen-reader-text">Buscar:</span>
+					<input type="search" class="search-field" placeholder="Buscar …" value="" name="s">
+				</label>
+				<input type="submit" class="search-submit" value="Buscar">
+			</form></aside>		    </div>
+		
+				    <div id="widget-area-3" class="widget-area">
+		        <aside id="text-4" class="widget widget_text">			<div class="textwidget"><div style="font-size:15px;">
+<b>Términos generales y condiciones para https://thehackingfactory.com/</b><br>
+
+1. Toda la información proporcionada en este sitio son para fines educativos. El sitio no se hace responsable en ningún caso de cualquier mal uso de la información.<br>
+
+2. La realización de las técnicas detalladas en los artículos de este sitio sin permiso es ilegal.<br>
+
+3. Todas las imágenes utilizadas se encuentran bajo licencias gratuitas para usos comerciales.
+</div></div>
+		</aside><aside id="archives-2" class="widget widget_archive"><h2 class="widget-title">Historico</h2>
+			<ul>
+					<li><a href="https://thehackingfactory.com/2021/08">agosto 2021</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2021/07">julio 2021</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/12">diciembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/09">septiembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/07">julio 2020</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/02">febrero 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2019/02">febrero 2019</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/10">octubre 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/04">abril 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/03">marzo 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/01">enero 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/10">octubre 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/08">agosto 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/07">julio 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/06">junio 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/05">mayo 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/04">abril 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/03">marzo 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/02">febrero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/01">enero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/12">diciembre 2016</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/11">noviembre 2016</a><span class="post-count">(4)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/10">octubre 2016</a><span class="post-count">(6)</span></li>
+			</ul>
+
+			</aside>		    </div>
+		
+			</div><!-- #tertiary -->
+
+		<div class="secondary-links"><ul id="menu-menu-principal" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a></li>
+</ul></div>
+		<div class="site-info">
+			<a href="http://wordpress.org/">Funciona con WordPress</a>
+			<span class="sep"> · </span>
+			Tema: Pique por <a href="http://wordpress.com/themes" rel="designer">WordPress.com</a>.    </div><!-- .site-info -->
+
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<!-- Cookie Bar -->
+<div id="cookie-law-bar" style="bottom:0;background:#363d4d;color:#fff;">The Hacking Factory utiliza cookies, por lo que para continuar navegando y aprendiendo, deberás aceptar el <a href="http://www.aboutcookies.org/" target="_blank"> uso de cookies</a> en la página.<button id="cookie-law-btn" style="background:#4caf50;color:#fff;" onclick="clb_accept();">Agree</button></div>
+<!-- End Cookie Bar --><link rel="stylesheet" id="gglcptch-css" href="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/gglcptch.css" type="text/css" media="all">
+<script type="text/javascript" id="apss-frontend-mainjs-js-extra">
+/* <![CDATA[ */
+var frontend_ajax_object = {"ajax_url":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","ajax_nonce":"4505a178ec"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/frontend.js.descarga" id="apss-frontend-mainjs-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/jquery.waypoints.min.js.descarga" id="waypoints-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/navigation.js.descarga" id="pique-navigation-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/skip-link-focus-fix.js.descarga" id="pique-skip-link-focus-fix-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/header.js.descarga" id="pique-header-js"></script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/comment-reply.min.js.descarga" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" id="wp_slimstat-js-extra">
+/* <![CDATA[ */
+var SlimStatParams = {"ajaxurl":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","baseurl":"\/","dnt":"noslimstat,ab-item","ci":"YTo0OntzOjEyOiJjb250ZW50X3R5cGUiO3M6NDoicG9zdCI7czo4OiJjYXRlZ29yeSI7czo3OiI4LDEwLDE0IjtzOjEwOiJjb250ZW50X2lkIjtpOjE2Mjc7czo2OiJhdXRob3IiO3M6MTM6ImRhcmthbmRyb2lkZXIiO30-.d8cab9ba7b1d3371f9f8646f72d853e8"};
+/* ]]> */
+</script>
+<script defer="" type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/wp-slimstat.min.js.descarga" id="wp_slimstat-js"></script>
+<script type="text/javascript" data-cfasync="false" async="async" defer="defer" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/api.js.descarga" id="gglcptch_api-js"></script>
+<script type="text/javascript" id="gglcptch_script-js-extra">
+/* <![CDATA[ */
+var gglcptch = {"options":{"version":"v2","sitekey":"6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5","error":"<strong>Advertencia<\/strong>:&nbsp;Se ha encontrado m\u00e1s de un reCAPTCHA en el formulario actual. Por favor, elimina todos los campos innecesarios de reCAPTCHA para que funcione correctamente.","disable":0,"theme":"light"},"vars":{"visibility":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/script.js.descarga" id="gglcptch_script-js"></script>
+
+
+
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div class="g-recaptcha-bubble-arrow" style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;"></div><div class="g-recaptcha-bubble-arrow" style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;"></div><div style="z-index: 2000000000; position: relative;"><iframe title="El reCAPTCHA caduca dentro de dos minutos" name="c-wzi0lqkrlhc1" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Analizando redes wifi (Primera parte) – TheHackingFactory_files/bframe.html" style="width: 100%; height: 100%;"></iframe></div></div></body></html>

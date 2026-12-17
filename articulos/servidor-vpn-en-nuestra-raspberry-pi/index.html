@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<!-- saved from url=(0066)https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="A/kargTFyk8MR5ueravczef/wIlTkbVk1qXQesp39nV+xNECPdLBVeYffxrM8TmZT6RArWGQVCJ0LRivD7glcAUAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZS5jb206NDQzIiwiZmVhdHVyZSI6IkRpc2FibGVUaGlyZFBhcnR5U3RvcmFnZVBhcnRpdGlvbmluZzIiLCJleHBpcnkiOjE3NDIzNDIzOTksImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi">
+
+<title>Servidor VPN en nuestra Raspberry Pi – TheHackingFactory</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net/">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed" href="https://thehackingfactory.com/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed de los comentarios" href="https://thehackingfactory.com/comments/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Comentario Servidor VPN en nuestra Raspberry Pi del feed" href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi/feed">
+<script type="text/javascript" async="" charset="utf-8" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/recaptcha__es.js.descarga" crossorigin="anonymous" integrity="sha384-cJI2QquWDOdrA+jmH2bImwHGGpArvc9wVfQ/K6I8KUlCpwEXzP8aFbQ7HpKJ4Lt8"></script><script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/thehackingfactory.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.6.2"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/style.min.css" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="apss-font-awesome-four-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-frontend-css-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/frontend.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-font-opensans-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/css" type="text/css" media="all">
+<link rel="stylesheet" id="cookie-law-bar-css-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/cookie-law-bar.css" type="text/css" media="all">
+<link rel="stylesheet" id="pique-style-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/style.css" type="text/css" media="screen">
+<link rel="stylesheet" id="pique-fonts-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/css(1)" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/font-awesome(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="genericons-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/genericons.css" type="text/css" media="all">
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/jquery.min.js.descarga" id="jquery-core-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/jquery-migrate.min.js.descarga" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/cookie-law-bar.js.descarga" id="cookie-law-bar-js-js"></script>
+<link rel="https://api.w.org/" href="https://thehackingfactory.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://thehackingfactory.com/wp-json/wp/v2/posts/1830"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thehackingfactory.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.6.2">
+<link rel="canonical" href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi">
+<link rel="shortlink" href="https://thehackingfactory.com/?p=1830">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fservidor-vpn-en-nuestra-raspberry-pi">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fservidor-vpn-en-nuestra-raspberry-pi&amp;format=xml">
+	<style type="text/css">
+		</style>
+			<style type="text/css">
+					#masthead .site-branding .site-title a,
+			#masthead .site-branding .site-description  {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+			}
+				</style>
+		<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("https://darkandroider.github.io/thehackingfactory/assets/img/matrix-azul.jpg"); background-position: center center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
+</style>
+	<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-32x32.png" sizes="32x32">
+<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-180x180.png">
+<meta name="msapplication-TileImage" content="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-270x270.png">
+<script src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/wp-emoji-release.min.js.descarga" defer=""></script></head>
+
+<body class="post-template-default single single-post postid-1830 single-format-standard custom-background">
+<div id="page" class="hfeed site">
+
+	<a class="skip-link screen-reader-text" href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi#content">Saltar al contenido</a>
+
+	<header id="masthead" class="site-header" role="banner" style="height: 443.188px;">
+
+						<a class="pique-header" href="https://thehackingfactory.com/" rel="home">
+					<img width="1400" height="400" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/raspberry-pi-950490_1920-1400x400.jpg" class="attachment-pique-header size-pique-header wp-post-image" alt="" id="pique-header-image" decoding="async" fetchpriority="high">				</a>
+					
+		<div class="site-branding">
+						<h1 class="site-title"><a href="https://thehackingfactory.com/" title="TheHackingFactory" rel="home">TheHackingFactory</a></h1>
+			<p class="site-description">Sitio donde aprender un poco de hacking y seguridad.</p>
+		</div><!-- .site-branding -->
+
+				<div id="site-navigation-wrapper">
+			<nav id="site-navigation" class="main-navigation" role="navigation">
+				<div class="menu-menu-principal-container"><ul id="primary-menu" class="menu nav-menu" aria-expanded="false"><li id="menu-item-10" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li id="menu-item-11" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a>
+<ul class="sub-menu">
+	<li id="menu-item-1117" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1117"><a href="https://thehackingfactory.com/category/wifi">Wifi</a></li>
+	<li id="menu-item-1119" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1119"><a href="https://thehackingfactory.com/category/herramientas">Herramientas</a></li>
+	<li id="menu-item-1118" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1118"><a href="https://thehackingfactory.com/category/hardening">Hardening</a></li>
+	<li id="menu-item-1120" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1120"><a href="https://thehackingfactory.com/category/windows">Windows</a></li>
+	<li id="menu-item-1817" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1817"><a href="https://thehackingfactory.com/category/dns">DNS</a></li>
+	<li id="menu-item-1818" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1818"><a href="https://thehackingfactory.com/category/dispositivos-moviles">Dispositivos Móviles</a></li>
+</ul>
+</li>
+<li id="more-menu" class="menu-item menu-item-has-children" style=""><a href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi#"><span class="screen-reader-text">More</span></a><ul class="sub-menu"></ul></li></ul></div>			</nav><!-- #site-navigation -->
+		</div>
+		
+	</header><!-- #masthead -->
+
+	<div id="content" class="site-content">
+
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+
+		
+			
+<article id="post-1830" class="post-1830 post type-post status-publish format-standard has-post-thumbnail hentry category-configuracion category-linux tag-linux tag-raspberry tag-vpn">
+	<header class="entry-header">
+		<time class="entry-date published" datetime="2016-12-20T08:56:32+01:00">20 diciembre, 2016</time><time class="updated" datetime="2017-03-18T13:22:33+01:00">18 marzo, 2017</time> por <a class="url fn n" href="https://www.linkedin.com/in/roberto-fernandez-darkandroider/" target="_blank" rel="noopener noreferrer">darko</a><!-- .entry-meta -->
+		<h1 class="entry-title">Servidor VPN en nuestra Raspberry Pi</h1>	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<p>Estás en el trabajo y necesitas urgentemente el documento que habías hecho por la noche. Pero, no puede ser posible, te lo has dejado en casa porque lo has guardado en el disco duro de red y no en el pendrive…. ¿Y qué podemos hacer ahora?. ¿Ir a casa a por él?. Imposible. ¿Decir a alguien que nos lo traiga?. Venga, va…. . Para que no nos vuelva a suceder algo así, vamos a crearnos en casa un servidor VPN con el que poder conectarnos desde cualquier sitio y acceder a nuestra red.</p>
+<h1>REQUISITOS</h1>
+<p>Se ha utilizado el siguiente software/hardware para este artículo:</p>
+<ul>
+<li>Raspberry Pi Modelo 3 con:
+<ul>
+<li>SO Raspbian, instalado y actualizado.</li>
+<li>OpenVPN Server.</li>
+</ul>
+</li>
+<li>Disco duro de red WD MyCloud.</li>
+</ul>
+<p>El esquema sobre el que se va a basar el artículo sería el siguiente:</p>
+<p><img decoding="async" class="size-full wp-image-1909 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_esquema.png" alt="" width="1033" height="409" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_esquema.png 1033w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_esquema-300x119.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_esquema-768x304.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_esquema-1024x405.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_esquema-505x200.png 505w" sizes="(max-width: 1033px) 100vw, 1033px"></p>
+<h1>INSTALACIÓN DE OPENVPN</h1>
+<p>Comenzaremos por instalar el software necesario para montar el servior VPN. Para ello, vamos a utilizar <strong>OpenVPN</strong> que vamos a instalar a través del comando <em>apt-get install openvpn</em> :</p>
+<p><img decoding="async" class="size-full wp-image-1857 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_instalacion_vpn.png" alt="" width="608" height="69" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_instalacion_vpn.png 608w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_instalacion_vpn-300x34.png 300w" sizes="(max-width: 608px) 100vw, 608px"></p>
+<p>La instalación es sencilla y rápida. Para poder generar las claves correspondientes, OpenVPN utiliza el paquete <em>easy-rsa</em> que hace uso de los métodos de cifrado RSA. Para utilizar este paquete (asegurarse de que somo root) copiaremos el contenido del directorio <em>/usr/share/easy-rsa/</em> en el directorio de instalación de OpenVPN que es <em>/etc/openvpn/ </em>:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1842 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_copiar_easy-rsa_13.png" alt="thf_vpn_copiar_easy-rsa_13" width="803" height="38" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_copiar_easy-rsa_13.png 803w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_copiar_easy-rsa_13-300x14.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_copiar_easy-rsa_13-768x36.png 768w" sizes="(max-width: 803px) 100vw, 803px"></p>
+<p>Una vez copiado, nos situamos en el directorio <em>/etc/openvpn/easy-rsa</em> , editaremos el fichero con nombre <em>vars</em> y modificamos las siguientes líneas:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1859 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_configuracion_vars_1.png" alt="" width="477" height="82" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_vars_1.png 477w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_vars_1-300x52.png 300w" sizes="(max-width: 477px) 100vw, 477px"></p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1860 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_configuracion_vars_2.png" alt="" width="419" height="105" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_vars_2.png 419w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_vars_2-300x75.png 300w" sizes="(max-width: 419px) 100vw, 419px"></p>
+<p>En la primera línea que hemos modificado, estamos estableciendo el directorio raíz de <em>easy-rsa</em> en el que se encuentra la carpeta <em>keys</em> en la que se generarán las claves. En la segunda línea establecemos el tamaño de la clave de cifrado, cuyo valor es recomendable que sea &gt;=2048 bits.</p>
+<h1>CA Y CERTIFICADOS</h1>
+<p>Una CA o Autoridad Certificadora es una entidad emisora de certificados digitales SSL firmados que sólo proporciona certificados sobre un dominio concreto a su propietario, aseguran la validez de un certificado y verifican que el servidor es quien dice ser. Como ejemplo, para entenderlo mejor, cuando nos conectamos a una página web segura, la dirección url comenzará por HTTPS y se mostrará un candado de color verde:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1878 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_https.png" alt="" width="450" height="135" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_https.png 450w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_https-300x90.png 300w" sizes="(max-width: 450px) 100vw, 450px"></p>
+<p>Al pulsar sobre el candado, se muestra información sobre la compañía que ha expedido el certificado que se utiliza para cifrar la conexión entre nosotros y el servidor y que verifica la legitimidad de la página. Como información adicional, veamos el ejemplo con la página de <em>https://www.google.es</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1879 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_google_certificado.png" alt="" width="758" height="750" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_google_certificado.png 758w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_google_certificado-300x297.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_google_certificado-100x100.png 100w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_google_certificado-202x200.png 202w" sizes="(max-width: 758px) 100vw, 758px"></p>
+<p>Estos certificados son un elemento muy importante en seguridad ya que con el certificado legítimo de una empresa (y su clave privada) sería posible suplantar un servidor legítimo o incluso peor si alguien consigue la clave privada de una CA ya que se podrían crear y firmar certificados válidos para un dominio. A continuación se muestra una tabla de todos los tipos de fichero que nos vamos a encontrar, por quién es requerido y su propósito:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1877 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/tabla_certificados_openvpn.png" alt="" width="989" height="193" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/tabla_certificados_openvpn.png 989w, https://darkandroider.github.io/thehackingfactory/assets/img/tabla_certificados_openvpn-300x59.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/tabla_certificados_openvpn-768x150.png 768w" sizes="(max-width: 989px) 100vw, 989px"></p>
+<h1>CREANDO LOS CERTIFICADOS DE LA CA</h1>
+<p>En este apartado vamos a crear la CA y sus certificados. Para ello, procederemos a ejecutar por orden los siguientes comandos por orden:</p>
+<ul>
+<li><strong>source ./vars</strong> : carga la configuración del fichero vars.</li>
+<li><strong>./clean-all</strong> : elimina todas las claves existentes en el directorio /keys.</li>
+<li><strong>./build-ca</strong> : genera las claves de la Autoridad Certificadora que será la encargada de expedir nuestros certificados.</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1833 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_operaciones_1.png" alt="thf_vpn_operaciones_1" width="818" height="99" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_1.png 818w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_1-300x36.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_1-768x93.png 768w" sizes="(max-width: 818px) 100vw, 818px"></p>
+<p>Durante este proceso se solicitará cierta información que identificará a la CA. En este ejemplo hemos puesto los siguientes datos ficticios:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1834 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_operaciones_2.png" alt="thf_vpn_operaciones_2" width="819" height="145" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_2.png 819w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_2-300x53.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_operaciones_2-768x136.png 768w" sizes="(max-width: 819px) 100vw, 819px"></p>
+<h1>CREANDO LOS CERTIFICADOS DEL SERVIDOR</h1>
+<p>Una vez generada la CA, procederemos a generar las claves de nuestro servidor VPN al que hemos denominado <em>HackVPNServer</em> . Ejecutaremos el siguiente comando <em>./build-key-server &lt;nombre_de_servidor&gt;</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1835 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_generar_key_server_3.png" alt="thf_vpn_generar_key_server_3" width="820" height="42" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_3.png 820w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_3-300x15.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_3-768x39.png 768w" sizes="(max-width: 820px) 100vw, 820px"></p>
+<p>Al igual que el anterior proceso de generación de las claves de la CA, se solicitará cierta información que rellenaremos como el ejemplo anterior. Después se solicitarán dos campos que dejaremos en blanco (“A challenge password” y “An optional company name”) y finalmente se mostrará un resumen de los datos introducidos, preguntando y confirmando si queremos firmar el certificado, a lo que responderemos <em>y</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1837 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_generar_key_server_info_4.png" alt="thf_vpn_generar_key_server_info_4" width="819" height="360" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_info_4.png 819w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_info_4-300x132.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_info_4-768x338.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_server_info_4-455x200.png 455w" sizes="(max-width: 819px) 100vw, 819px"></p>
+<h1>CREANDO LOS CERTIFICADOS DE LOS CLIENTES</h1>
+<p>Ya tenemos creadas las claves de la CA y del servidor VPN. Procederemos ahora a crear los certificados y las claves de los clientes que se van a conectar al servidor. En este caso, vamos a crear certificados para &nbsp;nuestro dispositivo android. Para ello ejecutaremos el comando <em>./build-key-pass &lt;nombre_cliente&gt;</em> en el que nosotros hemos denominado al cliente (que es nuestro móvil) <em>HackingVPNHuawei</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1848 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_generar_key_cliente_5-1.png" alt="thf_vpn_generar_key_cliente_5" width="803" height="41" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_5-1.png 803w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_5-1-300x15.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_5-1-768x39.png 768w" sizes="(max-width: 803px) 100vw, 803px"></p>
+<p>Durante el proceso de generación de los certificados de cliente se solicitará la contraseña del mismo, que es la que necesitaremos para poder conectarnos al servidor VPN. Se recomienda introducir una contraseña robusta de mínimo 8 caracteres con minúsculas, mayúsculas, números y símbolos:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1849 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_generar_key_cliente_password_6-1.png" alt="thf_vpn_generar_key_cliente_password_6" width="802" height="57" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_password_6-1.png 802w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_password_6-1-300x21.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_key_cliente_password_6-1-768x55.png 768w" sizes="(max-width: 802px) 100vw, 802px"></p>
+<p>Con el certificado de cliente y su correspondiente clave creada, vamos a añadir una protección extra al cifrado utilizado para prevenir técnicas de fuerza bruta. Para ello, ejecutaremos el siguiente comando <em>openssl rsa -in &lt;nombre_cliente&gt;.key -des3 -out &lt;nombre_cliente&gt;.3des.key</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1851 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_evitar_brute_force_7.png" alt="thf_vpn_evitar_brute_force_7" width="803" height="34" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force_7.png 803w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force_7-300x13.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force_7-768x33.png 768w" sizes="(max-width: 803px) 100vw, 803px"></p>
+<p>Al igual que hemos estado viendo durante estos procesos, se solicitará la contraseña del fichero (que hemos puesto anteriormente) y otra adicional (nosotros hemos insertado la misma):</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1852 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_evitar_brute_force2_7.png" alt="thf_vpn_evitar_brute_force2_7" width="803" height="83" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force2_7.png 803w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force2_7-300x31.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_brute_force2_7-768x79.png 768w" sizes="(max-width: 803px) 100vw, 803px"></p>
+<h1>INTERCAMBIO DE CLAVES: DIFFIE-HELLMAN</h1>
+<p>El protocolo Diffie-Hellman para el intercambio de claves permite acordar, entre dos máquinas y a través de un canal no seguro, una clave simétrica con la que firmar posteriormente la comunicación entre ambas. Para generar los parámetros del intercambio de claves, ejecutaremos el comando siguiente <em>./build-dh</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1865 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_generar_claves_dh_8.png" alt="" width="820" height="80" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_claves_dh_8.png 820w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_claves_dh_8-300x29.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_generar_claves_dh_8-768x75.png 768w" sizes="(max-width: 820px) 100vw, 820px"></p>
+<p>Este proceso se demorará &nbsp;un tiempo debido a la longitud de clave. Para continuar, protegeremos nuestro servidor VPN de posibles ataques de denegación de servicio DoS creando un código de mensaje de autenticación pregenerado (ta.key) que el servidor detectará y permitirá la conexión. Esta&nbsp;clave&nbsp;se denomina HMAC y se genera con el siguiente comando <em>openvpn –genkey –secret ta.key</em> :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1866 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_evitar_DoS_9.png" alt="" width="820" height="99" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_DoS_9.png 820w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_DoS_9-300x36.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_evitar_DoS_9-768x93.png 768w" sizes="(max-width: 820px) 100vw, 820px"></p>
+<h1>CONFIGURANDO EL SERVIDOR VPN</h1>
+<p>Ya tenemos creado la CA, el servidor VPN, los parámetros Diffie-Hellman, los clientes, etc… Pero nos falta toda la configuración del servidor: dirección ip en la que estará a la escucha, puerto, protocolo, etc… Para especificar todos estos parámetros, crearemos el fichero <em>server.conf</em> en la ruta <em>/etc/openvpn/</em> cuyo contenido inicial de este fichero es el siguiente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1867 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_server_conf_10.png" alt="" width="818" height="742" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_server_conf_10.png 818w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_server_conf_10-300x272.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_server_conf_10-768x697.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_server_conf_10-220x200.png 220w" sizes="(max-width: 818px) 100vw, 818px"></p>
+<p>Como alguno se ha quejado de que no puede copiar el contenido del fichero, aquí disponéis de dos versiones del fichero:</p>
+<ul>
+<li>Versión larga con explicaciones: <a href="https://github.com/OpenVPN/openvpn/blob/master/sample/sample-config-files/server.conf">https://github.com/OpenVPN/openvpn/blob/master/sample/sample-config-files/server.conf</a></li>
+<li>Versión corta como la que se muestra arriba: <a href="https://gist.github.com/laurenorsini/9925434">https://gist.github.com/laurenorsini/9925434</a></li>
+</ul>
+<p>Una vez copiado el contenido, necesitaremos sustituir la dirección ip u otro datos en aquellas líneas que lo soliciten. Si por algún casual, es posible acceder al disco duro de red pero no a internet puede que tengáis que cambiar en el fichero anterior la línea de la resolución DNS y poner como dirección 8.8.8.8 :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1910 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_dns.png" alt="" width="617" height="74" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_dns.png 617w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_dns-300x36.png 300w" sizes="(max-width: 617px) 100vw, 617px"></p>
+<h1>CREACIÓN DEL FICHERO .OVPN</h1>
+<p>Para poder conectarnos con a nuestro servidor VPN utilzaremos el software de OpenVPN que requiere un fichero con extensión <em>.ovpn . </em>Este fichero lo vamos a generar a partir del fichero <em>.key</em> del cliente. Necesitaremos un script para tal cometido, que podemos encontrar en la siguiente página:</p>
+<p style="text-align: center;"><a href="https://gist.github.com/laurenorsini/10013430" target="_blank">Script MakeOVPN – https://gist.github.com/laurenorsini/10013430</a></p>
+<p>Copiamos ese script dentro de la carpeta de los certificados <em>/etc/openvpn/easy-rsa/keys. </em>Antes de ejecutarlo es necesario también crear un fichero llamado <em>Default.txt</em> en la ruta <em>/etc/openvpn/easy-rsa/keys</em> que cont<em>endrá los parámetros necesarios para generar los certificados en formato .ovpn. El contenido del fichero será el siguiente:</em></p>
+<p><img loading="lazy" decoding="async" class=" wp-image-2508 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_default.png" alt="" width="577" height="221" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_default.png 721w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_default-300x115.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_default-522x200.png 522w" sizes="(max-width: 577px) 100vw, 577px"></p>
+<p>Comose observa, hemos marcado la opción del protocolo que vamos a utilizar y la opción de la dirección IP remota y puerto para establecer la conexión. Con este fichero creado, ejecutamos el siguiente comando <em>./MakeOVPN.sh </em>en el que introduciremos el nombre del cliente en cuestión:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1840 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_makeovpn_12.png" alt="thf_vpn_makeovpn_12" width="803" height="151" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_makeovpn_12.png 803w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_makeovpn_12-300x56.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_makeovpn_12-768x144.png 768w" sizes="(max-width: 803px) 100vw, 803px"></p>
+<p>Para poder copiar dicho fichero a nuestro dispositivo, necesitamos establecer permisos menos restrictivos, tanto a las carpetas jerárquicas como al fichero <em>.ovpn . </em>Ejecutaremos los siguientes comandos:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1861 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_permisos_copia_fichero.png" alt="" width="842" height="78" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero.png 842w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero-300x28.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero-768x71.png 768w" sizes="(max-width: 842px) 100vw, 842px"></p>
+<p>Ahora sólo tendremos que copiar el fichero .ovpn en el dispositivo correspondiente, en este caso, nuestro móvil Android. Terminada la copia restauraremos los permisos de las carpetas, repitiendo los mismos pasos pero con permiso más restrictivo:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1862 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_permisos_copia_fichero_2.png" alt="" width="843" height="68" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero_2.png 843w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero_2-300x24.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_permisos_copia_fichero_2-768x62.png 768w" sizes="(max-width: 843px) 100vw, 843px"></p>
+<h1>INSTALACIÓN DE CLIENTE NO-IP</h1>
+<p>La conexión con nuestro servidor VPN requiere una dirección ip y un puerto de conexión. Como nuestra dirección ip no es estática y puede cambiar, utilizaremos un cliente con el que asociar nuestra dirección ip pública con un nombre de host con el fin de no tener que estar acordándonos cada vez que queramos conectar. En este caso utilizaremos el cliente de <em>no-ip.com. </em>Simplemente<em> r</em>ellenamos el formulario de registro<em>:</em></p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1874 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_cuenta_no-ip.png" alt="" width="1027" height="682" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cuenta_no-ip.png 1027w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cuenta_no-ip-300x199.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cuenta_no-ip-768x510.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cuenta_no-ip-1024x680.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cuenta_no-ip-301x200.png 301w" sizes="(max-width: 1027px) 100vw, 1027px"></p>
+<p>Ahora en nuestra raspberry vamos a crear un directorio, por ejemplo <em>~/no-ip, </em>en el que descargar el código del cliente y compilarlo</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1873 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_no_ip_install.png" alt="" width="827" height="407" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_no_ip_install.png 827w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_no_ip_install-300x148.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_no_ip_install-768x378.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_no_ip_install-406x200.png 406w" sizes="(max-width: 827px) 100vw, 827px"></p>
+<p>Accedemos al directorio y compilamos con <em>sudo make &amp;&amp; sudo make install</em> .</p>
+<h1>CONFIGURACIÓN DE LA RASPBERRY</h1>
+<p>El supuesto escenario sobre el que vamos a configurar nuestra Raspberry Pi es el siguiente: vamos a conectar nuestra Raspberry Pi al router de forma inalámbrica, a través de la interfaz <em>wlan0</em>. Para ello, asignaremos a la Raspberry Pi una dirección ip estática (en este caso la 192.168.0.18) y crearemos un fichero <em>wpa_supplicant.conf</em> para automatizar la conexión al router.</p>
+<p>El fichero <em>wpa_supplicant.conf</em> lo generaremos con el siguiente comando <em>wpa_supplicant -B -D &lt;driver&gt; -i &lt;interfaz&gt; -c &lt;ruta al fichero .conf&gt;</em> (Ver artículo “Conexión wifi desde un terminal Linux”):</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1844 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_wpa_supplicant_15.png" alt="thf_vpn_wpa_supplicant_15" width="804" height="140" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_wpa_supplicant_15.png 804w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_wpa_supplicant_15-300x52.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_wpa_supplicant_15-768x134.png 768w" sizes="(max-width: 804px) 100vw, 804px"></p>
+<p>Para la asignación de la dirección ip estática editamos el fichero <em>/etc/network/interfaces</em> y añadimos los siguientes datos:</p>
+<ul>
+<li>Conexión automática a nuestro punto de acceso (primera caja roja).</li>
+<li>Reglas de firewall (segunda caja roja).</li>
+<li>Dirección ip estática y configuración de nuestra red por defecto (tercera caja roja).</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1912 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_interfaces.png" alt="" width="809" height="247" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_interfaces.png 809w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_interfaces-300x92.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_interfaces-768x234.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_interfaces-655x200.png 655w" sizes="(max-width: 809px) 100vw, 809px"></p>
+<p>La última fila del fichero anterior ejecuta un script para establecer las reglas del firewall y poder acceder a nuestro disco duro de red. Crearemos el fichero <em>firewall-openvpn-rules.sh</em> cuyo contenido será el siguiente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1856 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_configuracion_iptables.png" alt="" width="842" height="205" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_iptables.png 842w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_iptables-300x73.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_iptables-768x187.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_configuracion_iptables-821x200.png 821w" sizes="(max-width: 842px) 100vw, 842px"></p>
+<p>La reglas añadidas realizan las siguientes acciones:</p>
+<ul>
+<li>Limpieza de las reglas que hubiera establecidas anteriormente (primer cuadro).</li>
+<li>Establecer una política permisiva por defecto (segundo cuadro).</li>
+<li>Permitir la redirección de paquetes desde la interfaz <em>tun0</em> a la interfaz <em>wlan0</em> que es la que tendrá acceso al resto de la red (tercer cuadro).</li>
+<li>Enrutar a través de la interfaz <em>wlan0</em> todos los paquetes que tengan como ip origen 10.8.0.0/24 y como ip destino 192.168.0.14, que es el disco duro de red al que queremos acceder (tercer cuadro).</li>
+</ul>
+<p>Para hacer que nuesra raspberry actúe como un router y se permita el reenvío de paquetes, necesitamos establecer la siguiente variable ubicada en el fichero <em>/proc/sys/net/ipv4/ip_forward</em> con valor 1 :</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1868 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_sysctl_conf_11.png" alt="" width="821" height="59" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_sysctl_conf_11.png 821w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_sysctl_conf_11-300x22.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_sysctl_conf_11-768x55.png 768w" sizes="(max-width: 821px) 100vw, 821px"></p>
+<h1>INSTALACIÓN DEL CLIENTE EN EL MOVIL</h1>
+<p>Como último punto del artículo, instalaremos la aplicación <em>OpenVPN</em> en nuestro dispositivo:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1887 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_cliente_market.png" alt="" width="533" height="720" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_market.png 533w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_market-222x300.png 222w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_market-148x200.png 148w" sizes="(max-width: 533px) 100vw, 533px"></p>
+<p>Una vez instalado, abrimos la aplicación y pulsamos la opción <em>Import&nbsp;</em> del menú desplegable a través de los tres puntos situados en la parte superior derecha:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1888 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_cliente_1.png" alt="" width="532" height="708" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_1.png 532w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_1-225x300.png 225w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_1-150x200.png 150w" sizes="(max-width: 532px) 100vw, 532px"></p>
+<p>Seleccionamos <em>Import Profile from SD Card </em>y buscaremos el fichero .ovpn en el directorio en el que lo hayamos guardado:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1889 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_cliente_2.png" alt="" width="532" height="699" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_2.png 532w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_2-228x300.png 228w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_cliente_2-152x200.png 152w" sizes="(max-width: 532px) 100vw, 532px"></p>
+<p>Sólo nos faltaría introducir la contraseña del certificado y que todo funcione correctamente:</p>
+<p><img loading="lazy" decoding="async" class="size-full wp-image-1896 aligncenter" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/THF_VPN_conectado.png" alt="" width="532" height="658" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_conectado.png 532w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_conectado-243x300.png 243w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_VPN_conectado-162x200.png 162w" sizes="(max-width: 532px) 100vw, 532px"></p>
+<p>&nbsp;</p>
+<p>En esta última imagen se puede apreciar que el servidor OpenVPN nos ha asignado la dirección ip interna 10.8.0.10. Como hemos enrutado a través de iptables todos los paquetes cuya dirección ip pertenezca al rango 10.8.0.0/24 hacia la dirección ip 192.168.0.18, ya podemos acceder a nuestro disco duro de red y copiar el documento que necesitamos.</p>
+<p>Espero que os haya gustado.</p>
+<p><em>“Don’t give up. Great things take time.”</em></p>
+<div class="apss-social-share apss-theme-4 clearfix ">
+				<div class="apss-twitter apss-single-icon">
+					<a rel="nofollow" href="https://twitter.com/intent/tweet?text=Servidor%20VPN%20en%20nuestra%20Raspberry%20Pi&amp;url=https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi&amp;" title="Compartir en Twitter" target="_blank">
+						<div class="apss-icon-block clearfix">
+							<i class="fab fa-twitter"></i>
+							<span class="apss-social-text">Compartir en Twitter</span><span class="apss-share">Tweet</span>
+						</div>
+											</a>
+				</div>
+								<div class="apss-linkedin apss-single-icon">
+					<a rel="nofollow" title="Compartir en Linkedin" target="_blank" href="http://www.linkedin.com/sharing/share-offsite/?url=https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi">
+						<div class="apss-icon-block clearfix"><i class="fab fa-linkedin"></i>
+							<span class="apss-social-text">Compartir en Linkedin</span>
+							<span class="apss-share">Compartir</span>
+						</div>
+					</a>
+				</div>
+				</div>			</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="cat-links">Publicado en <a href="https://thehackingfactory.com/category/configuracion" rel="category tag">Configuración</a>, <a href="https://thehackingfactory.com/category/linux" rel="category tag">Linux</a></span><span class="tags-links">Etiquetado <a href="https://thehackingfactory.com/tag/linux" rel="tag">Linux</a>, <a href="https://thehackingfactory.com/tag/raspberry" rel="tag">Raspberry</a>, <a href="https://thehackingfactory.com/tag/vpn" rel="tag">VPN</a></span>	</footer><!-- .entry-footer -->
+</article><!-- #post-## -->
+
+			
+	<nav class="navigation post-navigation" aria-label="Entradas">
+		<h2 class="screen-reader-text">Navegación de entradas</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://thehackingfactory.com/conexion-wifi-desde-un-terminal-de-linux" rel="prev"><span>Anterior</span> Conexión Wifi desde un terminal de Linux</a></div><div class="nav-next"><a href="https://thehackingfactory.com/apks-que-no-son-lo-que-parecen" rel="next"><span>Siguiente</span> APKs que no son lo que parecen</a></div></div>
+	</nav>
+			
+<div id="comments" class="comments-area">
+
+	
+	
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Deja una respuesta <small><a rel="nofollow" id="cancel-comment-reply-link" href="https://thehackingfactory.com/servidor-vpn-en-nuestra-raspberry-pi#respond" style="display:none;">Cancelar la respuesta</a></small></h3><form action="https://thehackingfactory.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate=""><p class="comment-notes"><span id="email-notes">Tu dirección de correo electrónico no será publicada.</span> <span class="required-field-message">Los campos obligatorios están marcados con <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comentario <span class="required">*</span></label> <textarea autocomplete="new-password" id="comment" name="db85c8ab68" cols="45" rows="8" maxlength="65525" required=""></textarea><textarea id="aa88e32935e5aa7dd98ac96ec5fc908c" aria-label="hp-comment" aria-hidden="true" name="comment" autocomplete="new-password" style="padding:0 !important;clip:rect(1px, 1px, 1px, 1px) !important;position:absolute !important;white-space:nowrap !important;height:1px !important;width:1px !important;overflow:hidden !important;" tabindex="-1"></textarea><script data-noptimize="">document.getElementById("comment").setAttribute( "id", "aa88e32935e5aa7dd98ac96ec5fc908c" );document.getElementById("db85c8ab68").setAttribute( "id", "comment" );</script></p><p class="comment-form-author"><label for="author">Nombre <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required=""></p>
+<p class="comment-form-email"><label for="email">Correo electrónico <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required=""></p>
+<p class="comment-form-url"><label for="url">Web</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url"></p>
+<div class="gglcptch gglcptch_v2"><div id="gglcptch_recaptcha_1684089328" class="gglcptch_recaptcha"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-7pox7bvj1f4v" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/anchor.html"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/saved_resource(1).html"></iframe></div>
+				<noscript>
+					<div style="width: 302px;">
+						<div style="width: 302px; height: 422px; position: relative;">
+							<div style="width: 302px; height: 422px; position: absolute;">
+								<iframe src="https://www.google.com/recaptcha/api/fallback?k=6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5" frameborder="0" scrolling="no" style="width: 302px; height:422px; border-style: none;"></iframe>
+							</div>
+						</div>
+						<div style="border-style: none; bottom: 12px; left: 25px; margin: 0px; padding: 0px; right: 25px; background: #f9f9f9; border: 1px solid #c1c1c1; border-radius: 3px; height: 60px; width: 300px;">
+							<input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px !important; height: 40px !important; border: 1px solid #c1c1c1 !important; margin: 10px 25px !important; padding: 0px !important; resize: none !important;">
+						</div>
+					</div>
+				</noscript></div><p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Publicar el comentario"> <input type="hidden" name="comment_post_ID" value="1830" id="comment_post_ID">
+<input type="hidden" name="comment_parent" id="comment_parent" value="0">
+</p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>Δ<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="1729595367126"><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo" style="background-image: url(&#39;https://darkandroider.github.io/thehackingfactory/assets/img/cropped-cropped-TheHackingFactoryAzul.png&#39;)">
+
+			<div id="tertiary" class="widget-area footer-widget-area" role="complementary">
+				    <div id="widget-area-2" class="widget-area">
+		        <aside id="text-3" class="widget widget_text"><h2 class="widget-title">¿Quienes somos?</h2>			<div class="textwidget"><div style="width:100%;height:200px;float:left;padding-right:50px;"><img src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/9ff48bbe3cc7b8af20e8fe1567798630.png" width="25%"> Darko: Entusiasta de la informática y en especial de la seguridad informática que considero mi principal motivación lo que me lleva a querer aprender más y más. </div>
+<div style="width:100%;height:300px;float:left;padding-right:50px;padding-top:50px;">
+</div>
+</div>
+		</aside><aside id="search-2" class="widget widget_search"><h2 class="widget-title">Buscador</h2><form role="search" method="get" class="search-form" action="https://thehackingfactory.com/">
+				<label>
+					<span class="screen-reader-text">Buscar:</span>
+					<input type="search" class="search-field" placeholder="Buscar …" value="" name="s">
+				</label>
+				<input type="submit" class="search-submit" value="Buscar">
+			</form></aside>		    </div>
+		
+				    <div id="widget-area-3" class="widget-area">
+		        <aside id="text-4" class="widget widget_text">			<div class="textwidget"><div style="font-size:15px;">
+<b>Términos generales y condiciones para https://thehackingfactory.com/</b><br>
+
+1. Toda la información proporcionada en este sitio son para fines educativos. El sitio no se hace responsable en ningún caso de cualquier mal uso de la información.<br>
+
+2. La realización de las técnicas detalladas en los artículos de este sitio sin permiso es ilegal.<br>
+
+3. Todas las imágenes utilizadas se encuentran bajo licencias gratuitas para usos comerciales.
+</div></div>
+		</aside><aside id="archives-2" class="widget widget_archive"><h2 class="widget-title">Historico</h2>
+			<ul>
+					<li><a href="https://thehackingfactory.com/2021/08">agosto 2021</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2021/07">julio 2021</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/12">diciembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/09">septiembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/07">julio 2020</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/02">febrero 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2019/02">febrero 2019</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/10">octubre 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/04">abril 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/03">marzo 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/01">enero 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/10">octubre 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/08">agosto 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/07">julio 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/06">junio 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/05">mayo 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/04">abril 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/03">marzo 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/02">febrero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/01">enero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/12">diciembre 2016</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/11">noviembre 2016</a><span class="post-count">(4)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/10">octubre 2016</a><span class="post-count">(6)</span></li>
+			</ul>
+
+			</aside>		    </div>
+		
+			</div><!-- #tertiary -->
+
+		<div class="secondary-links"><ul id="menu-menu-principal" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a></li>
+</ul></div>
+		<div class="site-info">
+			<a href="http://wordpress.org/">Funciona con WordPress</a>
+			<span class="sep"> · </span>
+			Tema: Pique por <a href="http://wordpress.com/themes" rel="designer">WordPress.com</a>.    </div><!-- .site-info -->
+
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<!-- Cookie Bar -->
+<div id="cookie-law-bar" style="bottom:0;background:#363d4d;color:#fff;">The Hacking Factory utiliza cookies, por lo que para continuar navegando y aprendiendo, deberás aceptar el <a href="http://www.aboutcookies.org/" target="_blank"> uso de cookies</a> en la página.<button id="cookie-law-btn" style="background:#4caf50;color:#fff;" onclick="clb_accept();">Agree</button></div>
+<!-- End Cookie Bar --><link rel="stylesheet" id="gglcptch-css" href="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/gglcptch.css" type="text/css" media="all">
+<script type="text/javascript" id="apss-frontend-mainjs-js-extra">
+/* <![CDATA[ */
+var frontend_ajax_object = {"ajax_url":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","ajax_nonce":"5cfbef1978"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/frontend.js.descarga" id="apss-frontend-mainjs-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/jquery.waypoints.min.js.descarga" id="waypoints-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/navigation.js.descarga" id="pique-navigation-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/skip-link-focus-fix.js.descarga" id="pique-skip-link-focus-fix-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/header.js.descarga" id="pique-header-js"></script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/comment-reply.min.js.descarga" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" id="wp_slimstat-js-extra">
+/* <![CDATA[ */
+var SlimStatParams = {"ajaxurl":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","baseurl":"\/","dnt":"noslimstat,ab-item","ci":"YTo0OntzOjEyOiJjb250ZW50X3R5cGUiO3M6NDoicG9zdCI7czo4OiJjYXRlZ29yeSI7czoxMzoiMywyMywxMCwyNSwyNCI7czoxMDoiY29udGVudF9pZCI7aToxODMwO3M6NjoiYXV0aG9yIjtzOjEzOiJkYXJrYW5kcm9pZGVyIjt9.e9b51190da9452e5670e4475a6546e75"};
+/* ]]> */
+</script>
+<script defer="" type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/wp-slimstat.min.js.descarga" id="wp_slimstat-js"></script>
+<script type="text/javascript" data-cfasync="false" async="async" defer="defer" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/api.js.descarga" id="gglcptch_api-js"></script>
+<script type="text/javascript" id="gglcptch_script-js-extra">
+/* <![CDATA[ */
+var gglcptch = {"options":{"version":"v2","sitekey":"6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5","error":"<strong>Advertencia<\/strong>:&nbsp;Se ha encontrado m\u00e1s de un reCAPTCHA en el formulario actual. Por favor, elimina todos los campos innecesarios de reCAPTCHA para que funcione correctamente.","disable":0,"theme":"light"},"vars":{"visibility":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/script.js.descarga" id="gglcptch_script-js"></script>
+
+
+
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div class="g-recaptcha-bubble-arrow" style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;"></div><div class="g-recaptcha-bubble-arrow" style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;"></div><div style="z-index: 2000000000; position: relative;"><iframe title="El reCAPTCHA caduca dentro de dos minutos" name="c-7pox7bvj1f4v" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Servidor VPN en nuestra Raspberry Pi – TheHackingFactory_files/bframe.html" style="width: 100%; height: 100%;"></iframe></div></div></body></html>

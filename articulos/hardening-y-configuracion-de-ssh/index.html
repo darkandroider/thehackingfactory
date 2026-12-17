@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<!-- saved from url=(0062)https://thehackingfactory.com/hardening-y-configuracion-de-ssh -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="A/kargTFyk8MR5ueravczef/wIlTkbVk1qXQesp39nV+xNECPdLBVeYffxrM8TmZT6RArWGQVCJ0LRivD7glcAUAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZS5jb206NDQzIiwiZmVhdHVyZSI6IkRpc2FibGVUaGlyZFBhcnR5U3RvcmFnZVBhcnRpdGlvbmluZzIiLCJleHBpcnkiOjE3NDIzNDIzOTksImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh">
+
+<title>Hardening y configuración de SSH – TheHackingFactory</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net/">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed" href="https://thehackingfactory.com/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed de los comentarios" href="https://thehackingfactory.com/comments/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Comentario Hardening y configuración de SSH del feed" href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh/feed">
+<script type="text/javascript" async="" charset="utf-8" src="./Hardening y configuración de SSH – TheHackingFactory_files/recaptcha__es.js.descarga" crossorigin="anonymous" integrity="sha384-cJI2QquWDOdrA+jmH2bImwHGGpArvc9wVfQ/K6I8KUlCpwEXzP8aFbQ7HpKJ4Lt8"></script><script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/thehackingfactory.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.6.2"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/style.min.css" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="apss-font-awesome-four-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-frontend-css-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/frontend.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-font-opensans-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/css" type="text/css" media="all">
+<link rel="stylesheet" id="cookie-law-bar-css-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/cookie-law-bar.css" type="text/css" media="all">
+<link rel="stylesheet" id="pique-style-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/style.css" type="text/css" media="screen">
+<link rel="stylesheet" id="pique-fonts-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/css(1)" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/font-awesome(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="genericons-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/genericons.css" type="text/css" media="all">
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/jquery.min.js.descarga" id="jquery-core-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/jquery-migrate.min.js.descarga" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/cookie-law-bar.js.descarga" id="cookie-law-bar-js-js"></script>
+<link rel="https://api.w.org/" href="https://thehackingfactory.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://thehackingfactory.com/wp-json/wp/v2/posts/617"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thehackingfactory.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.6.2">
+<link rel="canonical" href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh">
+<link rel="shortlink" href="https://thehackingfactory.com/?p=617">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fhardening-y-configuracion-de-ssh">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fhardening-y-configuracion-de-ssh&amp;format=xml">
+	<style type="text/css">
+		</style>
+			<style type="text/css">
+					#masthead .site-branding .site-title a,
+			#masthead .site-branding .site-description  {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+			}
+				</style>
+		<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("https://darkandroider.github.io/thehackingfactory/assets/img/matrix-azul.jpg"); background-position: center center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
+</style>
+	<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-32x32.png" sizes="32x32">
+<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-180x180.png">
+<meta name="msapplication-TileImage" content="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-270x270.png">
+<script src="./Hardening y configuración de SSH – TheHackingFactory_files/wp-emoji-release.min.js.descarga" defer=""></script></head>
+
+<body class="post-template-default single single-post postid-617 single-format-standard custom-background">
+<div id="page" class="hfeed site">
+
+	<a class="skip-link screen-reader-text" href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh#content">Saltar al contenido</a>
+
+	<header id="masthead" class="site-header" role="banner" style="height: 443.188px;">
+
+						<a class="pique-header" href="https://thehackingfactory.com/" rel="home">
+					<img width="1400" height="400" src="./Hardening y configuración de SSH – TheHackingFactory_files/hacking-1685092_1920-1400x400.jpg" class="attachment-pique-header size-pique-header wp-post-image" alt="" id="pique-header-image" decoding="async" fetchpriority="high">				</a>
+					
+		<div class="site-branding">
+						<h1 class="site-title"><a href="https://thehackingfactory.com/" title="TheHackingFactory" rel="home">TheHackingFactory</a></h1>
+			<p class="site-description">Sitio donde aprender un poco de hacking y seguridad.</p>
+		</div><!-- .site-branding -->
+
+				<div id="site-navigation-wrapper">
+			<nav id="site-navigation" class="main-navigation" role="navigation">
+				<div class="menu-menu-principal-container"><ul id="primary-menu" class="menu nav-menu" aria-expanded="false"><li id="menu-item-10" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li id="menu-item-11" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a>
+<ul class="sub-menu">
+	<li id="menu-item-1117" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1117"><a href="https://thehackingfactory.com/category/wifi">Wifi</a></li>
+	<li id="menu-item-1119" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1119"><a href="https://thehackingfactory.com/category/herramientas">Herramientas</a></li>
+	<li id="menu-item-1118" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1118"><a href="https://thehackingfactory.com/category/hardening">Hardening</a></li>
+	<li id="menu-item-1120" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1120"><a href="https://thehackingfactory.com/category/windows">Windows</a></li>
+	<li id="menu-item-1817" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1817"><a href="https://thehackingfactory.com/category/dns">DNS</a></li>
+	<li id="menu-item-1818" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1818"><a href="https://thehackingfactory.com/category/dispositivos-moviles">Dispositivos Móviles</a></li>
+</ul>
+</li>
+<li id="more-menu" class="menu-item menu-item-has-children" style=""><a href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh#"><span class="screen-reader-text">More</span></a><ul class="sub-menu"></ul></li></ul></div>			</nav><!-- #site-navigation -->
+		</div>
+		
+	</header><!-- #masthead -->
+
+	<div id="content" class="site-content">
+
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+
+		
+			
+<article id="post-617" class="post-617 post type-post status-publish format-standard has-post-thumbnail hentry category-hardening tag-hardening tag-linux">
+	<header class="entry-header">
+		<time class="entry-date published" datetime="2016-10-16T15:29:56+02:00">16 octubre, 2016</time><time class="updated" datetime="2021-07-28T10:06:47+02:00">28 julio, 2021</time> por <a class="url fn n" href="https://www.linkedin.com/in/roberto-fernandez-darkandroider/" target="_blank" rel="noopener noreferrer">darko</a><!-- .entry-meta -->
+		<h1 class="entry-title">Hardening y configuración de SSH</h1>	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<p>Cuando tenemos que&nbsp;configurar un servidor SSH en un equipo para acceder remotamente desde otro equipo, podemos hacerlo&nbsp;de dos maneras:</p>
+<ul>
+<li>A través de usuario/password.</li>
+<li>A través de claves SSH (Clave Pública y Clave Privada).</li>
+</ul>
+<p>El problema de configurarlo a través de usuario/password es que al tener varios servidores y cada uno con&nbsp;su propias credenciales, es un poco complicado acordarse de todas ellas.</p>
+<p>Para solucionar este problema utilizaremos claves SSH (Clave pública – Clave privada). La <em>Clave Pública&nbsp;</em>es la que pondremos en cada uno de estos servidores SSH a los que sólo podremos entrar con nuestra <em>Clave Privada</em>. Ambas claves se generan como un par de forma que sólo con esa clave privada podremos acceder al servidor que tiene la&nbsp;clave pública correspondiente. Muchas veces, para entenderlo de una manera fácil, esto se explica como:</p>
+<ul>
+<li><em>Clave Pública</em> &gt;&gt; Cerradura</li>
+<li><em>Clave privada</em> &gt;&gt; Llave</li>
+</ul>
+<p>Podemos tener numerosas cerraduras pero sólo una llave.</p>
+<h2>Requisitos</h2>
+<p>Se han utilizado para este artículo dos equipos con <em>Kali Linux</em> y otro equipo con <em>Windows</em> <em>10</em>.</p>
+<h2>Pasos a seguir</h2>
+<p>Describiremos en este apartado los pasos a seguir para configurar desde cero un servidor SSH, generar las claves pública y privada y conectarnos en remoto.</p>
+<h3>Instalar el servicio SSH</h3>
+<p>Como primer paso, instalaremos el <em>servidor</em> <em>SSH</em>&nbsp;:</p>
+<p><img decoding="async" class=" size-full wp-image-758 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_instalacion1.png" alt="ssh_instalacion" width="719" height="74" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_instalacion1.png 719w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_instalacion1-300x31.png 300w" sizes="(max-width: 719px) 100vw, 719px"></p>
+<p>Una vez instalado, arrancaremos el servicio y comprobaremos su estado:</p>
+<p><img decoding="async" class=" size-full wp-image-761 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_arrancar_estado.png" alt="ssh_arrancar_estado" width="722" height="256" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_arrancar_estado.png 722w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_arrancar_estado-300x106.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_arrancar_estado-564x200.png 564w" sizes="(max-width: 722px) 100vw, 722px"></p>
+<h3>Comprobación de claves SSH existentes</h3>
+<p>Si por algún casual ya teníamos instalado y configurado un servidor&nbsp;SSH, comprobaremos si existen&nbsp;claves SSH anteriores. Para ello nos moveremos al directorio oculto <em>~/.ssh</em> del usuario y listaremos los ficheros:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-770 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_claves_antiguas.png" alt="ssh_claves_antiguas" width="365" height="76" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_claves_antiguas.png 365w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_claves_antiguas-300x62.png 300w" sizes="(max-width: 365px) 100vw, 365px"><br>
+Como se puede observar, tenemos dos ficheros de un usuario antiguo, la clave pública y la clave privada. Como no las necesitamos podemos borrarlas o guardarlas en un directorio temporal. Nuestra opción será guardarlas en un directorio nuevo <em>ssh_backup</em>:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-776 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_backup_old_keys2.png" alt="ssh_backup_old_keys" width="643" height="144" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_backup_old_keys2.png 643w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_backup_old_keys2-300x67.png 300w" sizes="(max-width: 643px) 100vw, 643px"></p>
+<p>De esta forma no perdemos las claves de ese usuario por si las necesitásemos.</p>
+<h3>Generando las nuevas claves SSH</h3>
+<p>Vamos a empezar a crear las claves SSH para el usuario. Generaremos las claves utilizando el comando <em>ssh-keygen</em> al que pasaremos los parámetros siguientes:</p>
+<ul>
+<li><strong>Parámetro -t &lt;tipo&gt;</strong>: indicaremos el tipo de cifrado que queremos utilizar. En este caso RSA.</li>
+<li><strong>Parámetro -b &lt;longitud&gt;</strong>: indicaremos la longitud de clave.</li>
+<li><strong>Parámetro -C &lt;etiqueta&gt;</strong>: indicaremos una etiqueta identificativa para generar las claves. Puede ser un correo, nombre de usuario, etc…</li>
+</ul>
+<p>Por defecto el comando <em>ssh-keygen</em> crea claves SSH con cifrado RSA de 2048 bits. A continuación se muestra un ejemplo en el que hemos utilizado RSA como cifrado para las claves, 4096 como la longitud de clave y un correo electrónico como etiqueta identificativa:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-783 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_generacion_claves1.png" alt="ssh_generacion_claves" width="814" height="380" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_generacion_claves1.png 814w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_generacion_claves1-300x140.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_generacion_claves1-768x359.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_generacion_claves1-428x200.png 428w" sizes="(max-width: 814px) 100vw, 814px"></p>
+<p>Durante el proceso de creación de claves se han solicitado los siguientes datos:</p>
+<ul>
+<li><strong>Nombre del fichero en el que guardar las claves SSH</strong>: si vamos a tener varios usuarios, se pueden crear con un formato propio. Por ejemplo: ssh_usuario1, ssh_usuario2, etc… Por defecto se asiganará el nombre id_rsa.</li>
+<li><strong>Contraseña para el fichero de claves</strong>: debe ser una clave robusta de mínimo 8 caracteres formada por números, letras (Mayúscula y minúsculas) y símbolos. Si no especifficamos una, nos conectaríamos automáticamente gracias al intercambio de claves.</li>
+</ul>
+<p>Finalmente ya tendremos nuestras claves creadas: <em>thf_darko&nbsp;</em>para la clave privada e <em>thf_darko.pub</em>&nbsp;para la clave pública:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-792 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_claves_generadas.png" alt="ssh_claves_generadas" width="596" height="134" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_claves_generadas.png 596w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_claves_generadas-300x67.png 300w" sizes="(max-width: 596px) 100vw, 596px"></p>
+<p>Como hemos comentado anteriormente, las claves generadas se guardarán en el directorio oculto<em> ~/.ssh</em> del usuario.</p>
+<h3>Añadiendo las claves al fichero authorized_keys</h3>
+<p>Para poder conectarnos a través de SSH necesitamos poner el contenido de la clave pública <em>thf_darko.pub</em> en el fichero <em>authorized_keys</em> dentro del directorio <em>~/.ssh</em> del usuario en concreto. Si no existe&nbsp;este fichero lo crearemos nuevo. El contenido del fichero de clave pública sería el siguiente:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-802 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_contenido_id_rsa-pub1.png" alt="SSH_contenido_id_rsa.pub.png" width="814" height="181" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_contenido_id_rsa-pub1.png 814w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_contenido_id_rsa-pub1-300x67.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_contenido_id_rsa-pub1-768x171.png 768w" sizes="(max-width: 814px) 100vw, 814px"></p>
+<p>Copiaremos ese contenido en el fichero <em>authorized_keys</em> del directorio<em> ~/.ssh</em>:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-807 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_copy_to_authorized_keys.png" alt="ssh_copy_to_authorized_keys" width="591" height="129" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_copy_to_authorized_keys.png 591w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_copy_to_authorized_keys-300x65.png 300w" sizes="(max-width: 591px) 100vw, 591px"></p>
+<h3>Accediendo al servicio SSH</h3>
+<p>El fichero <em>authorized_keys</em> contiene la clave pública que hemos generado y es lo que nos va a permitir conectarnos con la clave privada. El fichero de clave privada <em>thf_darko</em> lo copiaremos a un lugar seguro ya que es nuestra llave para acceder a este servidor.</p>
+<p>En el equipo desde el que nos queremos conectar ubicaremos el fichero de clave privada en el directorio <em>~/.ssh</em> del mismo usuario para el que se han generado las claves:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-882 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_copiar_clave_privada.png" alt="ssh_copiar_clave_privada" width="724" height="225" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_copiar_clave_privada.png 724w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_copiar_clave_privada-300x93.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_copiar_clave_privada-644x200.png 644w" sizes="(max-width: 724px) 100vw, 724px"></p>
+<p>Sólo nos quedaría conectarnos al servidor SSH que configuramos ateriormente:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-886 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_conectado_remoto.png" alt="ssh_conectado_remoto" width="724" height="303" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_conectado_remoto.png 724w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_conectado_remoto-300x126.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_conectado_remoto-478x200.png 478w" sizes="(max-width: 724px) 100vw, 724px"></p>
+<h3>Accediendo al servicio SSH con Putty</h3>
+<p>Para acceder al servicio SSH con <em>Putty</em> desde Windows, tendremos que importar la clave privada que tenemos que utilizar y guardarla con el formato específico para <em>Putty</em> (OpenSSH &gt;&gt; Putty). Todo esto lo haremos con la herramienta <em>Puttygen</em> como veremos a continuación. Primero, habiendo descargado el programa, nos iremos a la pestaña <em>Conversions</em> y a la opción<em> Import key</em>:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-831 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_key_gen.png" alt="ssh_putty_key_gen" width="541" height="471" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen.png 541w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen-300x261.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen-230x200.png 230w" sizes="(max-width: 541px) 100vw, 541px"></p>
+<p>Habiendo seleccionado el fichero de clave privada que habíamos generado (<em>thf_darko</em>) se solicitará la clave que tuvimos que introducir durante la creación de las claves:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-835 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_key_gen_passwd.png" alt="ssh_putty_key_gen_passwd" width="479" height="466" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen_passwd.png 479w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen_passwd-300x292.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_key_gen_passwd-206x200.png 206w" sizes="(max-width: 479px) 100vw, 479px"></p>
+<p>Se cargará así la clave privada. Ahora rellenaremos el último campo donde especificaremos el valor de clave 4096 y pulsaremos el botón <em>Save private key</em>:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-842 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_private_imported1.png" alt="ssh_putty_private_imported" width="479" height="466" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_private_imported1.png 479w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_private_imported1-300x292.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_private_imported1-206x200.png 206w" sizes="(max-width: 479px) 100vw, 479px"></p>
+<p>El fichero guardado tendrá extensión .ppk .Por último, abriremos el cliente <em>Putty </em>e&nbsp;introduciremos la dirección ip y puerto del servidor. Faltaría importar el fichero de clave privada, guardado antes con <em>Puttygen</em>, en la opción <em>SSH</em> &gt;&gt; <em>Auth</em> del menú lateral:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-850 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_config.png" alt="ssh_putty_config" width="452" height="437" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_config.png 452w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_config-300x290.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_config-207x200.png 207w" sizes="(max-width: 452px) 100vw, 452px"></p>
+<p>Importamos el fichero y nos conectaremos con el botón <em>Open</em></p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-845 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_auth.png" alt="ssh_putty_auth" width="452" height="437" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_auth.png 452w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_auth-300x290.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_auth-207x200.png 207w" sizes="(max-width: 452px) 100vw, 452px"></p>
+<p>Al establecer conexión con el servidor se solicitará la contraseña de la clave privada:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-860 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_putty_conexion.png" alt="ssh_putty_conexion" width="661" height="270" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_conexion.png 661w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_conexion-300x123.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_putty_conexion-490x200.png 490w" sizes="(max-width: 661px) 100vw, 661px"></p>
+<p>Ya estamos conectados a nuestro servidor SSH.</p>
+<h3>Permisos del directorio ~/.ssh</h3>
+<p>Si la conexión SSH con el servidor no nos funciona correctamente es debido a que los permisos del directorio <em>~/.ssh</em> son demasiado permisivos por lo que siempre es recomendable cambiarlos a los siguientes:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-824 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_permisos_ssh_authorized_keys.png" alt="ssh_permisos_ssh_authorized_keys" width="501" height="46" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_permisos_ssh_authorized_keys.png 501w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_permisos_ssh_authorized_keys-300x28.png 300w" sizes="(max-width: 501px) 100vw, 501px"></p>
+<h2>Hardening SSH</h2>
+<p>Los ficheros de configuración de SSH son los siguientes:</p>
+<ul>
+<li><strong>ssh_config:</strong> es el fichero de configuración del cliente SSH. Puede localizarse en&nbsp;<em>/etc/ssh/ssh_config</em>&nbsp;(configuración genérica) o en <em>~/.ssh/config</em> (configuración para cada usuario).</li>
+<li><strong>sshd_config:</strong> es el fichero de configuración del servidor SSH. Puede localizarse en <em>/etc/ssh/sshd_config</em>.</li>
+</ul>
+<h3>Cambiar el puerto de SSH</h3>
+<p>El puerto por defecto del servidor SSH es el 22. Es recomendable cambiarlo debido a que muchos ataques están dirigidos a este puerto. De esta forma será menos localizable:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-894 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_port.png" alt="ssh_hardening_port" width="723" height="147" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_port.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_port-300x61.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<h3><b>Versiones de protocolo SSH</b></h3>
+<p>Existen dos versiones del protocolo SSH de las cuales la primera versión se encuentra obsoleta aunque por temas de compatibilidad aún se incluye.&nbsp;Esto es un error que se debe solcuionar indicando que sólo se permitan comunicaciones basadas en el protocolo 2:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-895 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_protocol.png" alt="ssh_hardening_protocol" width="723" height="183" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_protocol.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_protocol-300x76.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<h3>Tiempo de pantalla de login</h3>
+<p>Cuando un usuario se intenta conectar al servidor SSH, se le solicita una contraseña durante un periodo de tiempo. Si en ese tiempo no se autentica, se cierra, evitando así posibles ataques de fuerza bruta. Por lo tanto, es recomendable cambiar el valor de la variable LoginGraceTime a 20 ó 30 segundos:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-896 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_login_grace_time.png" alt="ssh_hardening_login_grace_time" width="723" height="147" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_login_grace_time.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_login_grace_time-300x61.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<h3><b>Autenticación del usuario Root</b></h3>
+<p>Es la directiva más importante para hacer más seguro nuestro servidor. Muchos de los ataques al protocolo SSH se hacen utilizando al usuario root con el fin de que al instalar el sistema se le haya asignado una contraseña débil o fácilmente adivinable.&nbsp;Para evitar que el usuario root pueda autenticarse en el sistema, asignaremos el valor no a la variable PermitRootLogin:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-897 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_root_login.png" alt="ssh_hardening_root_login" width="723" height="129" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_root_login.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_root_login-300x54.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<h3>Permitir sólo usuarios definidos</h3>
+<p>Cualquier usuario, sabiendo la dirección del servidor SSH, puede intentar autenticarse o realizar un ataque. Limitando los usuarios que pueden autenticarse, nos asegura que no cualquier usurario puede autenticarse en el sistema. Podemos elaborar la lista por usuarios, añadiendo la variable <em>AllowUsers</em>, o por grupos, añadiendo la variable&nbsp;<em>AllowGroups:</em></p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-903 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_allow_users.png" alt="ssh_hardening_allow_users" width="723" height="62" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_allow_users.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_allow_users-300x26.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-904 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_allow_groups.png" alt="ssh_hardening_allow_groups" width="724" height="54" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_allow_groups.png 724w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_allow_groups-300x22.png 300w" sizes="(max-width: 724px) 100vw, 724px"></p>
+<h3>Deshabilitar la autenticación con usuario password</h3>
+<p>Debido a que en este artículo se utiliza el servidor SSH para conectarse con claves pública y privada, vamos a deshabilitar la autenticación con usuario/contraseña y habilitar la autenticación con clave pública. De esta forma sólo los usuarios con la clave privada podrán conectarse al servidor. Buscaremos la línea que pone <em>#PasswordAuthentication yes, </em>descomentaremos la&nbsp;línea y cambiaremos el valor de <em>yes</em> a <em>no </em>para que no se permita la conexión al servidor SSH a través de usuario y contraseña<em>:</em></p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-893 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_password_no.png" alt="ssh_hardening_password_no" width="723" height="434" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_password_no.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_password_no-300x180.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_password_no-333x200.png 333w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<p>De forma adicional, para permitir la autenticación con clave pública modificaremos la variable <em>PubKeyAuthentication</em> y le asignaremos el valor <em>yes</em>:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-906 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_pubkey_auth.png" alt="ssh_hardening_pubkey_auth" width="723" height="96" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_pubkey_auth.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_pubkey_auth-300x40.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<h3><b>Número máximo de intentos de autenticación</b></h3>
+<p>Muchas veces un usuario tiene numerosos intentos para autenticarse en un sistema. Esto facilita que ante un ataque de fuerza bruta la conexión no se cierre, pudiendo llevar a cabo el ataque. Modificando o añadiendo la variable <em>MaxAuthTries</em> con valor 2 estableceremos la cantidad de intentos que un usuario puede fallar al introducir las credenciales de forma que al tercer intento se cierra la conexión:</p>
+<p><img loading="lazy" decoding="async" class=" size-full wp-image-898 aligncenter" src="./Hardening y configuración de SSH – TheHackingFactory_files/ssh_hardening_max_tries.png" alt="ssh_hardening_max_tries" width="723" height="78" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_max_tries.png 723w, https://darkandroider.github.io/thehackingfactory/assets/img/ssh_hardening_max_tries-300x32.png 300w" sizes="(max-width: 723px) 100vw, 723px"></p>
+<p>Esperamos que os haya servido.</p>
+<p>“Don’t give up. Great things take time”</p>
+<h3></h3>
+<div class="apss-social-share apss-theme-4 clearfix ">
+				<div class="apss-twitter apss-single-icon">
+					<a rel="nofollow" href="https://twitter.com/intent/tweet?text=Hardening%20y%20configuraci%C3%B3n%20de%20SSH&amp;url=https://thehackingfactory.com/hardening-y-configuracion-de-ssh&amp;" title="Compartir en Twitter" target="_blank">
+						<div class="apss-icon-block clearfix">
+							<i class="fab fa-twitter"></i>
+							<span class="apss-social-text">Compartir en Twitter</span><span class="apss-share">Tweet</span>
+						</div>
+											</a>
+				</div>
+								<div class="apss-linkedin apss-single-icon">
+					<a rel="nofollow" title="Compartir en Linkedin" target="_blank" href="http://www.linkedin.com/sharing/share-offsite/?url=https://thehackingfactory.com/hardening-y-configuracion-de-ssh">
+						<div class="apss-icon-block clearfix"><i class="fab fa-linkedin"></i>
+							<span class="apss-social-text">Compartir en Linkedin</span>
+							<span class="apss-share">Compartir</span>
+						</div>
+					</a>
+				</div>
+				</div>			</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="cat-links">Publicado en <a href="https://thehackingfactory.com/category/hardening" rel="category tag">Hardening</a></span><span class="tags-links">Etiquetado <a href="https://thehackingfactory.com/tag/hardening" rel="tag">Hardening</a>, <a href="https://thehackingfactory.com/tag/linux" rel="tag">Linux</a></span>	</footer><!-- .entry-footer -->
+</article><!-- #post-## -->
+
+			
+	<nav class="navigation post-navigation" aria-label="Entradas">
+		<h2 class="screen-reader-text">Navegación de entradas</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://thehackingfactory.com/creando-un-tunel-ssh" rel="prev"><span>Anterior</span> Creando un túnel SSH</a></div><div class="nav-next"><a href="https://thehackingfactory.com/que-vulnerabilidades-tiene-tu-windows-windows-exploit-suggester" rel="next"><span>Siguiente</span> ¿Qué vulnerabilidades tiene tu windows?: Windows Exploit Suggester</a></div></div>
+	</nav>
+			
+<div id="comments" class="comments-area">
+
+	
+	
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Deja una respuesta <small><a rel="nofollow" id="cancel-comment-reply-link" href="https://thehackingfactory.com/hardening-y-configuracion-de-ssh#respond" style="display:none;">Cancelar la respuesta</a></small></h3><form action="https://thehackingfactory.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate=""><p class="comment-notes"><span id="email-notes">Tu dirección de correo electrónico no será publicada.</span> <span class="required-field-message">Los campos obligatorios están marcados con <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comentario <span class="required">*</span></label> <textarea autocomplete="new-password" id="comment" name="db85c8ab68" cols="45" rows="8" maxlength="65525" required=""></textarea><textarea id="a489b74cc073ba5425a8b4732c5158d4" aria-label="hp-comment" aria-hidden="true" name="comment" autocomplete="new-password" style="padding:0 !important;clip:rect(1px, 1px, 1px, 1px) !important;position:absolute !important;white-space:nowrap !important;height:1px !important;width:1px !important;overflow:hidden !important;" tabindex="-1"></textarea><script data-noptimize="">document.getElementById("comment").setAttribute( "id", "a489b74cc073ba5425a8b4732c5158d4" );document.getElementById("db85c8ab68").setAttribute( "id", "comment" );</script></p><p class="comment-form-author"><label for="author">Nombre <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required=""></p>
+<p class="comment-form-email"><label for="email">Correo electrónico <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required=""></p>
+<p class="comment-form-url"><label for="url">Web</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url"></p>
+<div class="gglcptch gglcptch_v2"><div id="gglcptch_recaptcha_1913798640" class="gglcptch_recaptcha"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-pvr09twty6hd" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Hardening y configuración de SSH – TheHackingFactory_files/anchor.html"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;" src="./Hardening y configuración de SSH – TheHackingFactory_files/saved_resource(1).html"></iframe></div>
+				<noscript>
+					<div style="width: 302px;">
+						<div style="width: 302px; height: 422px; position: relative;">
+							<div style="width: 302px; height: 422px; position: absolute;">
+								<iframe src="https://www.google.com/recaptcha/api/fallback?k=6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5" frameborder="0" scrolling="no" style="width: 302px; height:422px; border-style: none;"></iframe>
+							</div>
+						</div>
+						<div style="border-style: none; bottom: 12px; left: 25px; margin: 0px; padding: 0px; right: 25px; background: #f9f9f9; border: 1px solid #c1c1c1; border-radius: 3px; height: 60px; width: 300px;">
+							<input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px !important; height: 40px !important; border: 1px solid #c1c1c1 !important; margin: 10px 25px !important; padding: 0px !important; resize: none !important;">
+						</div>
+					</div>
+				</noscript></div><p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Publicar el comentario"> <input type="hidden" name="comment_post_ID" value="617" id="comment_post_ID">
+<input type="hidden" name="comment_parent" id="comment_parent" value="0">
+</p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>Δ<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="1729603940311"><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo" style="background-image: url(&#39;https://darkandroider.github.io/thehackingfactory/assets/img/cropped-cropped-TheHackingFactoryAzul.png&#39;)">
+
+			<div id="tertiary" class="widget-area footer-widget-area" role="complementary">
+				    <div id="widget-area-2" class="widget-area">
+		        <aside id="text-3" class="widget widget_text"><h2 class="widget-title">¿Quienes somos?</h2>			<div class="textwidget"><div style="width:100%;height:200px;float:left;padding-right:50px;"><img src="./Hardening y configuración de SSH – TheHackingFactory_files/9ff48bbe3cc7b8af20e8fe1567798630.png" width="25%"> Darko: Entusiasta de la informática y en especial de la seguridad informática que considero mi principal motivación lo que me lleva a querer aprender más y más. </div>
+<div style="width:100%;height:300px;float:left;padding-right:50px;padding-top:50px;">
+</div>
+</div>
+		</aside><aside id="search-2" class="widget widget_search"><h2 class="widget-title">Buscador</h2><form role="search" method="get" class="search-form" action="https://thehackingfactory.com/">
+				<label>
+					<span class="screen-reader-text">Buscar:</span>
+					<input type="search" class="search-field" placeholder="Buscar …" value="" name="s">
+				</label>
+				<input type="submit" class="search-submit" value="Buscar">
+			</form></aside>		    </div>
+		
+				    <div id="widget-area-3" class="widget-area">
+		        <aside id="text-4" class="widget widget_text">			<div class="textwidget"><div style="font-size:15px;">
+<b>Términos generales y condiciones para https://thehackingfactory.com/</b><br>
+
+1. Toda la información proporcionada en este sitio son para fines educativos. El sitio no se hace responsable en ningún caso de cualquier mal uso de la información.<br>
+
+2. La realización de las técnicas detalladas en los artículos de este sitio sin permiso es ilegal.<br>
+
+3. Todas las imágenes utilizadas se encuentran bajo licencias gratuitas para usos comerciales.
+</div></div>
+		</aside><aside id="archives-2" class="widget widget_archive"><h2 class="widget-title">Historico</h2>
+			<ul>
+					<li><a href="https://thehackingfactory.com/2021/08">agosto 2021</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2021/07">julio 2021</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/12">diciembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/09">septiembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/07">julio 2020</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/02">febrero 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2019/02">febrero 2019</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/10">octubre 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/04">abril 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/03">marzo 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/01">enero 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/10">octubre 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/08">agosto 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/07">julio 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/06">junio 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/05">mayo 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/04">abril 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/03">marzo 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/02">febrero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/01">enero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/12">diciembre 2016</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/11">noviembre 2016</a><span class="post-count">(4)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/10">octubre 2016</a><span class="post-count">(6)</span></li>
+			</ul>
+
+			</aside>		    </div>
+		
+			</div><!-- #tertiary -->
+
+		<div class="secondary-links"><ul id="menu-menu-principal" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a></li>
+</ul></div>
+		<div class="site-info">
+			<a href="http://wordpress.org/">Funciona con WordPress</a>
+			<span class="sep"> · </span>
+			Tema: Pique por <a href="http://wordpress.com/themes" rel="designer">WordPress.com</a>.    </div><!-- .site-info -->
+
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<!-- Cookie Bar -->
+<div id="cookie-law-bar" style="bottom:0;background:#363d4d;color:#fff;">The Hacking Factory utiliza cookies, por lo que para continuar navegando y aprendiendo, deberás aceptar el <a href="http://www.aboutcookies.org/" target="_blank"> uso de cookies</a> en la página.<button id="cookie-law-btn" style="background:#4caf50;color:#fff;" onclick="clb_accept();">Agree</button></div>
+<!-- End Cookie Bar --><link rel="stylesheet" id="gglcptch-css" href="./Hardening y configuración de SSH – TheHackingFactory_files/gglcptch.css" type="text/css" media="all">
+<script type="text/javascript" id="apss-frontend-mainjs-js-extra">
+/* <![CDATA[ */
+var frontend_ajax_object = {"ajax_url":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","ajax_nonce":"4505a178ec"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/frontend.js.descarga" id="apss-frontend-mainjs-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/jquery.waypoints.min.js.descarga" id="waypoints-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/navigation.js.descarga" id="pique-navigation-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/skip-link-focus-fix.js.descarga" id="pique-skip-link-focus-fix-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/header.js.descarga" id="pique-header-js"></script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/comment-reply.min.js.descarga" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" id="wp_slimstat-js-extra">
+/* <![CDATA[ */
+var SlimStatParams = {"ajaxurl":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","baseurl":"\/","dnt":"noslimstat,ab-item","ci":"YTo0OntzOjEyOiJjb250ZW50X3R5cGUiO3M6NDoicG9zdCI7czo4OiJjYXRlZ29yeSI7czo3OiI0LDIyLDEwIjtzOjEwOiJjb250ZW50X2lkIjtpOjYxNztzOjY6ImF1dGhvciI7czoxMzoiZGFya2FuZHJvaWRlciI7fQ--.6b3357be9ae520d03228702867295c88"};
+/* ]]> */
+</script>
+<script defer="" type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/wp-slimstat.min.js.descarga" id="wp_slimstat-js"></script>
+<script type="text/javascript" data-cfasync="false" async="async" defer="defer" src="./Hardening y configuración de SSH – TheHackingFactory_files/api.js.descarga" id="gglcptch_api-js"></script>
+<script type="text/javascript" id="gglcptch_script-js-extra">
+/* <![CDATA[ */
+var gglcptch = {"options":{"version":"v2","sitekey":"6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5","error":"<strong>Advertencia<\/strong>:&nbsp;Se ha encontrado m\u00e1s de un reCAPTCHA en el formulario actual. Por favor, elimina todos los campos innecesarios de reCAPTCHA para que funcione correctamente.","disable":0,"theme":"light"},"vars":{"visibility":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Hardening y configuración de SSH – TheHackingFactory_files/script.js.descarga" id="gglcptch_script-js"></script>
+
+
+
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div class="g-recaptcha-bubble-arrow" style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;"></div><div class="g-recaptcha-bubble-arrow" style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;"></div><div style="z-index: 2000000000; position: relative;"><iframe title="El reCAPTCHA caduca dentro de dos minutos" name="c-pvr09twty6hd" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Hardening y configuración de SSH – TheHackingFactory_files/bframe.html" style="width: 100%; height: 100%;"></iframe></div></div></body></html>

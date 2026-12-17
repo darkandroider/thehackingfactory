@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Thank you for all, manual recon",
+    "slug": "Thank-you-for-all-manual-recon",
+    "category": ["Recon", "Bug Bounty"],
+    "path": "articulos/Thank-you-for-all-manual-recon/index.html"
+  },
+  {
+    "title": "To EventListener, from postMessage",
+    "slug": "to-eventlistener-from-postmessage",
+    "category": "Web Security",
+    "path": "articulos/to-eventlistener-from-postmessage/index.html"
+  },
+  {
+    "title": "Help me, I'm blind XSS",
+    "slug": "help-me-im-blind-xss",
+    "category": ["XSS", "Bug Bounty"],
+    "path": "articulos/help-me-im-blind-xss/index.html"
+  },
+  {
+    "title": "Dot Dot Semicolon RCE",
+    "slug": "dot-dot-semicolon-rce",
+    "category": ["RCE", "Bug Bounty"],
+    "path": "articulos/dot-dot-semicolon-rce/index.html"
+  }
+]

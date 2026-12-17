@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<!-- saved from url=(0070)https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta http-equiv="origin-trial" content="A/kargTFyk8MR5ueravczef/wIlTkbVk1qXQesp39nV+xNECPdLBVeYffxrM8TmZT6RArWGQVCJ0LRivD7glcAUAAACQeyJvcmlnaW4iOiJodHRwczovL2dvb2dsZS5jb206NDQzIiwiZmVhdHVyZSI6IkRpc2FibGVUaGlyZFBhcnR5U3RvcmFnZVBhcnRpdGlvbmluZzIiLCJleHBpcnkiOjE3NDIzNDIzOTksImlzU3ViZG9tYWluIjp0cnVlLCJpc1RoaXJkUGFydHkiOnRydWV9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="profile" href="http://gmpg.org/xfn/11">
+<link rel="pingback" href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno">
+
+<title>Mi primer Pentest – TheHackingFactory</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net/">
+<link rel="dns-prefetch" href="https://fonts.googleapis.com/">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed" href="https://thehackingfactory.com/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Feed de los comentarios" href="https://thehackingfactory.com/comments/feed">
+<link rel="alternate" type="application/rss+xml" title="TheHackingFactory » Comentario Mi primer Pentest del feed" href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno/feed">
+<script type="text/javascript" async="" charset="utf-8" src="./Mi primer Pentest – TheHackingFactory_files/recaptcha__es.js.descarga" crossorigin="anonymous" integrity="sha384-cJI2QquWDOdrA+jmH2bImwHGGpArvc9wVfQ/K6I8KUlCpwEXzP8aFbQ7HpKJ4Lt8"></script><script type="text/javascript">
+/* <![CDATA[ */
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/15.0.3\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/thehackingfactory.com\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.6.2"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83d\udc26\u200d\u2b1b","\ud83d\udc26\u200b\u2b1b")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+/* ]]> */
+</script>
+<style id="wp-emoji-styles-inline-css" type="text/css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./Mi primer Pentest – TheHackingFactory_files/style.min.css" type="text/css" media="all">
+<style id="classic-theme-styles-inline-css" type="text/css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css" type="text/css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+:root :where(.wp-block-pullquote){font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel="stylesheet" id="apss-font-awesome-four-css" href="./Mi primer Pentest – TheHackingFactory_files/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-frontend-css-css" href="./Mi primer Pentest – TheHackingFactory_files/frontend.css" type="text/css" media="all">
+<link rel="stylesheet" id="apss-font-opensans-css" href="./Mi primer Pentest – TheHackingFactory_files/css" type="text/css" media="all">
+<link rel="stylesheet" id="cookie-law-bar-css-css" href="./Mi primer Pentest – TheHackingFactory_files/cookie-law-bar.css" type="text/css" media="all">
+<link rel="stylesheet" id="pique-style-css" href="./Mi primer Pentest – TheHackingFactory_files/style.css" type="text/css" media="screen">
+<link rel="stylesheet" id="pique-fonts-css" href="./Mi primer Pentest – TheHackingFactory_files/css(1)" type="text/css" media="all">
+<link rel="stylesheet" id="fontawesome-css" href="./Mi primer Pentest – TheHackingFactory_files/font-awesome(1).min.css" type="text/css" media="all">
+<link rel="stylesheet" id="genericons-css" href="./Mi primer Pentest – TheHackingFactory_files/genericons.css" type="text/css" media="all">
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/jquery.min.js.descarga" id="jquery-core-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/jquery-migrate.min.js.descarga" id="jquery-migrate-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/cookie-law-bar.js.descarga" id="cookie-law-bar-js-js"></script>
+<link rel="https://api.w.org/" href="https://thehackingfactory.com/wp-json/"><link rel="alternate" title="JSON" type="application/json" href="https://thehackingfactory.com/wp-json/wp/v2/posts/3367"><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://thehackingfactory.com/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 6.6.2">
+<link rel="canonical" href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno">
+<link rel="shortlink" href="https://thehackingfactory.com/?p=3367">
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fmi-primer-test-de-intrusion-test-interno">
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="https://thehackingfactory.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fthehackingfactory.com%2Fmi-primer-test-de-intrusion-test-interno&amp;format=xml">
+	<style type="text/css">
+		</style>
+			<style type="text/css">
+					#masthead .site-branding .site-title a,
+			#masthead .site-branding .site-description  {
+				position: absolute;
+				clip: rect(1px, 1px, 1px, 1px);
+			}
+				</style>
+		<style type="text/css" id="custom-background-css">
+body.custom-background { background-image: url("https://darkandroider.github.io/thehackingfactory/assets/img/matrix-azul.jpg"); background-position: center center; background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
+</style>
+	<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-32x32.png" sizes="32x32">
+<link rel="icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-192x192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-180x180.png">
+<meta name="msapplication-TileImage" content="https://darkandroider.github.io/thehackingfactory/assets/img/cropped-THF_LOGO_3_10-copia-270x270.png">
+<script src="./Mi primer Pentest – TheHackingFactory_files/wp-emoji-release.min.js.descarga" defer=""></script></head>
+
+<body class="post-template-default single single-post postid-3367 single-format-standard custom-background">
+<div id="page" class="hfeed site">
+
+	<a class="skip-link screen-reader-text" href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno#content">Saltar al contenido</a>
+
+	<header id="masthead" class="site-header" role="banner" style="height: 443.188px;">
+
+						<a class="pique-header" href="https://thehackingfactory.com/" rel="home">
+					<img width="1400" height="400" src="./Mi primer Pentest – TheHackingFactory_files/hacker-1569744_1920-1400x400.jpg" class="attachment-pique-header size-pique-header wp-post-image" alt="" id="pique-header-image" decoding="async" fetchpriority="high">				</a>
+					
+		<div class="site-branding">
+						<h1 class="site-title"><a href="https://thehackingfactory.com/" title="TheHackingFactory" rel="home">TheHackingFactory</a></h1>
+			<p class="site-description">Sitio donde aprender un poco de hacking y seguridad.</p>
+		</div><!-- .site-branding -->
+
+				<div id="site-navigation-wrapper" style="height: 45.1875px;">
+			<nav id="site-navigation" class="main-navigation sticky" role="navigation">
+				<div class="menu-menu-principal-container"><ul id="primary-menu" class="menu nav-menu" aria-expanded="false"><li id="menu-item-10" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li id="menu-item-11" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a>
+<ul class="sub-menu">
+	<li id="menu-item-1117" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1117"><a href="https://thehackingfactory.com/category/wifi">Wifi</a></li>
+	<li id="menu-item-1119" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1119"><a href="https://thehackingfactory.com/category/herramientas">Herramientas</a></li>
+	<li id="menu-item-1118" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1118"><a href="https://thehackingfactory.com/category/hardening">Hardening</a></li>
+	<li id="menu-item-1120" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-1120"><a href="https://thehackingfactory.com/category/windows">Windows</a></li>
+	<li id="menu-item-1817" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1817"><a href="https://thehackingfactory.com/category/dns">DNS</a></li>
+	<li id="menu-item-1818" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-1818"><a href="https://thehackingfactory.com/category/dispositivos-moviles">Dispositivos Móviles</a></li>
+</ul>
+</li>
+<li id="more-menu" class="menu-item menu-item-has-children" style=""><a href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno#"><span class="screen-reader-text">More</span></a><ul class="sub-menu"></ul></li></ul></div>			</nav><!-- #site-navigation -->
+		</div>
+		
+	</header><!-- #masthead -->
+
+	<div id="content" class="site-content">
+
+	<div id="primary" class="content-area">
+		<main id="main" class="site-main" role="main">
+
+		
+			
+<article id="post-3367" class="post-3367 post type-post status-publish format-standard has-post-thumbnail hentry category-test-de-intrusion category-windows tag-auditoria tag-pentest tag-test-de-intrusion tag-windows">
+	<header class="entry-header">
+		<time class="entry-date published" datetime="2018-04-13T11:57:57+02:00">13 abril, 2018</time><time class="updated" datetime="2018-04-18T11:14:54+02:00">18 abril, 2018</time> por <a class="url fn n" href="https://www.linkedin.com/in/roberto-fernandez-darkandroider/" target="_blank" rel="noopener noreferrer">darko</a><!-- .entry-meta -->
+		<h1 class="entry-title">Mi primer Pentest</h1>	</header><!-- .entry-header -->
+
+	<div class="entry-content">
+		<p>Poner a prueba la red interna de una empresa para identificar posibles fallos por los cuales se podría llevar un ataque, tanto externa como internamente, es un ejercicio que podría prevenir la mayoría de las incidencias de seguridad y mejorar la seguridad de la red. Estos fallos, una vez detectados durante el Pentest, son informados para tomar las medidas y recomendaciones más acertadas con el objetivo de solucionar las vulnerabilidades de la mejor forma posible y en el menor plazo disponible. El artículo en sí es un caso ficticio que da una imagen por encima de lo que sería un Pentest interno.</p>
+<p>En resúmen, lo que vamos a hacer es ver que se podría llegar a hacer en la red interna y hasta dónde podemos llegar en función de las vulnerabilidades críticas identificadas.</p>
+<h1>TIPOS DE TEST DE INTRUSIÓN</h1>
+<p>Tenemos dos tipos de test de intrusión:</p>
+<h2><strong>TEST DE INTRUSIÓN EXTERNO</strong></h2>
+<p>Las pruebas de este tipo de test se realizan desde fuera de la empresa, utilizando toda la información disponible en internet con el objetivo de evaluar los sistemas de seguridad perimetrales, acceder a la red interna a través de la zona desmilitarizada DMZ y llegar a ser administrador del sistema.</p>
+<h2><strong>TEST DE INTRUSIÓN INTERNO</strong></h2>
+<p>Las pruebas de este tipo de test se realizan desde dentro de la empresa, utilizando la misma información que disponen los empleados con el objetivo de evaluar tanto las políticas internas como los sistemas de seguridad de la empresa, pivotar a través de los equipos de la red y lograr acceder al controlador de dominio como administrador.</p>
+<h1>DISCLAIMER</h1>
+<p>Todas las pruebas realizadas o conocimientos aportados a continuación tienen un propósito meramente educativo e informativo, por lo que cualquier uso malintencionado de las mismas no sería nuestra responsabilidad.</p>
+<h1>PROCEDIMIENTOS</h1>
+<p>Cuando comenzamos un test de intrusión interno, tenemos un objetivo claro, llegar a ser administradores en el Controlador de Dominio, ya que desde ahí es posible acceder a todos los equipos de la red. Es lo que se considera el “fin del juego”. Tanto si realizamos el test de intrusión de manera remota como si lo hacemos de manera presencial en las propias instalaciones del cliente, vamos a seguir una serie de pasos para intentar no dejar nada atrás. En el siguiente caso ficticio, tenemos que realizar un test de intrusión interno conectándonos a la red de la empresa a través de un servicio VPN, tal y como se observa en el siguiente gráfico:</p>
+<h2><img decoding="async" class="aligncenter size-full wp-image-3402" src="./Mi primer Pentest – TheHackingFactory_files/Esquema-de-red-inicial.png" alt="" width="840" height="470" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-inicial.png 840w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-inicial-300x168.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-inicial-768x430.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-inicial-357x200.png 357w" sizes="(max-width: 840px) 100vw, 840px"></h2>
+<p>Mas o menos, los pasos que vamos a llevar a cabo son los que se mostrarán a continuación. Esto no quiere decir que sean estos los que hay que seguir siempre, ni mucho menos. Como se dijo anteriormente, este artículo permite ver de forma muy genérica como se lleva a cabo un test de intrusión :</p>
+<ol>
+<li><strong>Descubrimiento de la red</strong>
+<ol>
+<li>Identificación y escaneo de los rangos</li>
+<li>Análisis del tráfico de red</li>
+</ol>
+</li>
+<li><strong>Análisis de vulnerabilidades</strong></li>
+<li><strong>Explotación de vulnerabilidades</strong></li>
+<li><strong>Postexplotación de vulnerabilidades</strong>
+<ol>
+<li>Escalado de privilegios</li>
+<li>Perfil del sistema</li>
+<li>Obtención de credenciales</li>
+<li>Información del dominio y usuarios</li>
+</ol>
+</li>
+<li><strong>Desplazamiento Horizontal </strong>
+<ol>
+<li>Pass The Hash</li>
+<li>Identificación del dominio y usuarios</li>
+</ol>
+</li>
+<li><strong>Desplazamiento Vertical</strong></li>
+</ol>
+<h2><strong>DESCUBRIMIENTO DE LA RED<br>
+</strong></h2>
+<p>Comenzaremos el Pentest recogiendo información, tanto de la que nos proporciona la red (ip asignada, mascara de red, etc… ) como del tráfico de la misma para poder construir un mapa.</p>
+<h3>IDENTIFICACIÓN Y ESCANEO DE RANGOS</h3>
+<p>Lo primero que haremos será identificar los segmentos de red con los que tenemos acceso para identificar los equipos con los que tenemos acceso y elaborar posteriormente un mapa de red. Además, si por ejemplo la dirección IP que se nos ha asignado pertenece al segmento de red 192.168.1.0/24 y llegamos al segmento de red 10.0.5.0/16 en el que se encuentran sistemas con servicios críticos que no deberían ser accesibles a usuarios no administradores, a no ser que nos digan lo contrario, identificaríamos una falta de segmentación de la red. Como herramientas para realizar este descubrimiento tenemos NMap, ARPScan, etc… .</p>
+<p>Es necesario tener en cuenta que, a la hora de realizar escaneos, es preferible no generar mucho ruido y utilizar técnicas sigilosas ya que puede que los sistemas de seguridad (Firewall, IDS, etc… ) se activen ante:</p>
+<ol>
+<li>Numerosas peticiones desde la misma dirección IP.</li>
+<li>Numerosas peticiones en un corto periodo de tiempo.</li>
+<li>Otros factores</li>
+</ol>
+<p>Debido a esto, nuestras pruebas pueden no tener respuesta o resultados no deseados. Una configuración de ejemplo para realizar un escaneo sigiloso con NMap puede ser la siguiente:</p>
+<p><img decoding="async" class="aligncenter wp-image-3591 size-full" src="./Mi primer Pentest – TheHackingFactory_files/THF_nmap_sigiloso-1-e1523568732433.png" alt="" width="753" height="111" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_nmap_sigiloso-1-e1523568732433.png 753w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_nmap_sigiloso-1-e1523568732433-300x44.png 300w" sizes="(max-width: 753px) 100vw, 753px"></p>
+<p>Más adelante veremos detalladas las opciones de ejecución.</p>
+<h3><strong>ANÁLISIS DEL TRÁFICO DE RED<br>
+</strong></h3>
+<p>A medida que llevamos a cabo el descubrimiento de IPs o una vez realizado, procederemos a realizar el análisis del tráfico de red (Wireshark) debido a que muchas veces se reciben paquetes que no iban dirigidos a nosotros y que pueden contener valiosa información, como por ejemplo, cookies de sesión o credenciales:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-3543" src="./Mi primer Pentest – TheHackingFactory_files/THF_Pentest_wireshark_passwd.png" alt="" width="1109" height="596" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_wireshark_passwd.png 1301w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_wireshark_passwd-300x161.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_wireshark_passwd-768x413.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_wireshark_passwd-1024x550.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_wireshark_passwd-372x200.png 372w" sizes="(max-width: 1109px) 100vw, 1109px"></p>
+<p>También comprobaremos los protocolos utilizados ya que algunos de ellos pueden ser vulnerables, como por ejemplo los protocolos LLMNR y NBT-NS a través de los cuales se puede obtener credenciales de usuario (LLMNR/NBT-NS Relay) .</p>
+<h2>ANÁLISIS DE VULNERABILIDADES</h2>
+<p>Ya tenemos todas las IPs vivas identificadas para cada rango. Ahora, por cada una de las máquinas identificadas, realizaremos un escaneo de los puertos más comunes, el servicio ofrecido y su correspondiente versión, con el objetivo de localizar vulnerabilidades. Al igual que en el primer punto, los escaneos de NMap deben ser sigilosos:</p>
+<ul>
+<li><strong>-T2</strong> : esta opción es la velocidad del escaneo, siendo -T5 el más agresivo, -T0 el más lento y -T3 la opción por defecto. Se recomienda usar -T2 o -T3 .</li>
+<li><strong>-sS</strong> : esta opción de escaneo (TCP SYN) no completa la conexión TCP, enviando un paquete RST para resetearla (SYN &gt; SYN/ACK &gt; RST) . Suele ser utilizado para evitar detección de Firewall.</li>
+<li><strong>-Pn</strong> : esta opción impide que se haga un ping al host antes de realizar el escaneo, que podría ser detectado por un IDS.</li>
+<li><strong>-f</strong> : esta opción fragmenta los paquetes enviados, regulando el tráfico enviado.</li>
+<li><strong>-sV</strong> : esta opción es necesaria para identificar el servicio y la versión disponible en cada puerto.</li>
+<li><strong>-vv</strong> : esta opción nos permitirá mostrar el porcentaje del proceso.</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3542" src="./Mi primer Pentest – TheHackingFactory_files/THF_Pentest_nmap_sigiloso.png" alt="" width="1094" height="404" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_nmap_sigiloso.png 1094w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_nmap_sigiloso-300x111.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_nmap_sigiloso-768x284.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_nmap_sigiloso-1024x378.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Pentest_nmap_sigiloso-542x200.png 542w" sizes="(max-width: 1094px) 100vw, 1094px"></p>
+<p>Una versión desactualizada de un servicio puede tener vulnerabilidades conocidas y fácilmente explotables a través de un exploit, accediendo así al sistema. Intentaremos acceder a los puertos descubiertos con el objetivo de encontrar paneles de administración, dispositivos sin credenciales o con credenciales por defecto, carpetas compartidas, versiones de sistemas operativos obsoletos, etc… .</p>
+<p>A continuación se muestra una consola de administración de Jenkins abierta en la que podemos acceder a la consola de ejecución de scripts:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3599" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_jenkins.png" alt="" width="1018" height="512" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_jenkins.png 1018w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_jenkins-300x151.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_jenkins-768x386.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_jenkins-398x200.png 398w" sizes="(max-width: 1018px) 100vw, 1018px"></p>
+<h2><strong>EXPLOTACIÓN DE VULNERABILIDADES<br>
+</strong></h2>
+<p>Localizadas todas las vulnerabilidades y potenciales puntos de entrada de las máquinas, comenzaremos a explotarlas para poder acceder al sistema. Iremos haciendo uso de los exploits correspondientes para cada vulnerabilidad identificada, siendo recomendable lanzar aquellos exploits que sabemos qué es lo que hacen y qué resultado vamos a obtener. De esta forma intentaremos provocar el menor impacto posible sobre el sistema y nos curaremos en salud.</p>
+<p>Vamos a poner como ejemplo algo más o menos reciente: EternalBlue. Nos encontramos con una máquina que tiene un sistema operativo <strong>Windows 7 Professional</strong> con el servicio <strong>SMB versión 1</strong><b> </b>en el puerto<strong>&nbsp;445 </strong>para la compartición de ficheros (servicio SMB):</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3632" src="./Mi primer Pentest – TheHackingFactory_files/THF_Penstes_eternal_scan.png" alt="" width="618" height="197" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_scan.png 618w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_scan-300x96.png 300w" sizes="(max-width: 618px) 100vw, 618px"></p>
+<p>Esta versión del protocolo SMB, es vulnerable al exploit de EternalBlue, utilizado por el WannaCry. Para asegurarnos de que nuestro exploit funcionará, utilizamos un módulo auxiliar:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-3638 size-full" src="./Mi primer Pentest – TheHackingFactory_files/THF_Penstes_eternal-2-e1524038741979.png" alt="" width="747" height="262" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal-2-e1524038741979.png 747w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal-2-e1524038741979-300x105.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal-2-e1524038741979-570x200.png 570w" sizes="(max-width: 747px) 100vw, 747px"></p>
+<p>Al lanzar el módulo, se verifica que esa máquina es vulnerable a EternalBlue MS017-10 :</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3639" src="./Mi primer Pentest – TheHackingFactory_files/THF_Penstes_eternal_run-1.png" alt="" width="915" height="115" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_run-1.png 915w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_run-1-300x38.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_run-1-768x97.png 768w" sizes="(max-width: 915px) 100vw, 915px"></p>
+<p>Configurando el exploit&nbsp;<em>exploit/windows/smb/ms17_010_eternalblue</em>&nbsp;y ejecutándolo, obtenemos una sesión de Meterpreter sobre el equipo víctima:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3641" src="./Mi primer Pentest – TheHackingFactory_files/THF_Penstes_eternal_exploit-1.png" alt="" width="395" height="97" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_exploit-1.png 395w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_eternal_exploit-1-300x74.png 300w" sizes="(max-width: 395px) 100vw, 395px"></p>
+<p>Este sistema operativo no parcheado nos ha permitido explotar la vulnerabilidad del servicio SMB con EternalBlue y acceder al sistema.</p>
+<h2><strong>POSTEXPLOTACIÓN</strong></h2>
+<p>La explotación del servicio fue exitosa y conseguimos acceder a la máquina. Dependiendo del tipo de servicio a explotar, puede ocurrir que el proceso se haya arrancado con un usuario sin privilegios, por lo que accederemos como un usuario normal, o que se haya arrancado con un usuario administrador, por lo que accederíamos como SYSTEM.</p>
+<p>Si fuéramos SYSTEM, la forma mas sencilla de obtener persistencia para garantizar y mantener el acceso a ese equipo es creando un usuario en el grupo administradores para poder acceder posteriormente:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3596" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_net_user.png" alt="" width="638" height="439" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_net_user.png 638w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_net_user-300x206.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_net_user-291x200.png 291w" sizes="(max-width: 638px) 100vw, 638px"></p>
+<p>Hay que asegurarse que, una vez haya terminado el Pentest, el usuario es eliminado. En el caso de que no fuéramos SYSTEM y fuésemos un usuario local, necesitaríamos escalar privilegios.</p>
+<h3><strong>ESCALADO DE PRIVILEGIOS</strong></h3>
+<p>Hemos explotado el servicio y accedido como un usuario sin privilegios. Intentaremos escalar los privilegios de la consola, por ejemplo a través del uso de un exploit local, para poder ejecutar comandos que requieren de permisos administrativos. Un ejemplo del proceso de escalado de credenciales a través de una consola de Metasploit podría ser el siguiente:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3394" src="./Mi primer Pentest – TheHackingFactory_files/THF_test_exploit_UAC.png" alt="" width="824" height="361" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_exploit_UAC.png 824w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_exploit_UAC-300x131.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_exploit_UAC-768x336.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_exploit_UAC-457x200.png 457w" sizes="(max-width: 824px) 100vw, 824px"></p>
+<p>Otro ejemplo sería utilizando <a href="https://thehackingfactory.com/que-vulnerabilidades-tiene-tu-windows-windows-exploit-suggester" target="_blank" rel="noopener">Windows Exploit Suggester</a>&nbsp;y hacer uso de cualquiera de los exploit que detalle el resultado:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3644" src="./Mi primer Pentest – TheHackingFactory_files/THF_Penstes_suggester.png" alt="" width="588" height="161" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_suggester.png 588w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_Penstes_suggester-300x82.png 300w" sizes="(max-width: 588px) 100vw, 588px"></p>
+<p>Son muchos los escenarios que nos podemos encontrar para la escalada de privilegios.</p>
+<h3><strong>PERFIL DEL SISTEMA<br>
+</strong></h3>
+<p>Una vez que hemos conseguido escalar privilegios, pasar de ser un usuario local a ser SYSTEM y garantizar persistencia, intentaremos obtener toda la información posible acerca del equipo:</p>
+<ul>
+<li>Software utilizado.</li>
+<li>Mecanismos de seguridad (Firewalls, Antivirus).</li>
+<li>Parches instalados.</li>
+<li>Interfaces de red del equipo (direcciones IP, puertas de enlace, etc…).</li>
+<li>Tablas de enrutamiento (identificar subredes).</li>
+<li>Ficheros locales que puedan contener información sensible (¿quién no ha guardado alguna contraseña en un .txt?).</li>
+</ul>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3601" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_creds.png" alt="" width="588" height="316" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_creds.png 588w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_creds-300x161.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_creds-372x200.png 372w" sizes="(max-width: 588px) 100vw, 588px"></p>
+<p>Toda la información recogida es útil.</p>
+<h3><strong>OBTENCIÓN DE CREDENCIALES</strong></h3>
+<p>Posiblemente en una organización con un gran número de equipos se utilice el mismo usuario administrador local en todas las máquinas en las que las credenciales son las mismas y podamos utilizar la técnica de Pass the Hash para el desplazamiento horizontal entre equipos. También puede darse el caso de que en el equipo se haya logado el administrador de dominio y podamos realizar un desplazamiento vertical hacia el controlador de dominio, como muestra el siguiente gráfico:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3377" src="./Mi primer Pentest – TheHackingFactory_files/Esquema-de-red.png" alt="" width="848" height="501" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red.png 848w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-300x177.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-768x454.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/Esquema-de-red-339x200.png 339w" sizes="(max-width: 848px) 100vw, 848px"></p>
+<p>Realizaremos el volcado de los hashes correspondientes a los usuarios que han iniciado sesión en la máquina. En los sistemas operativos Windows, las credenciales se almacenan como un Hash, formado con la siguiente estructura:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3373" src="./Mi primer Pentest – TheHackingFactory_files/Hashes_LM_NTLM.png" alt="" width="641" height="235" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/Hashes_LM_NTLM.png 641w, https://darkandroider.github.io/thehackingfactory/assets/img/Hashes_LM_NTLM-300x110.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/Hashes_LM_NTLM-546x200.png 546w" sizes="(max-width: 641px) 100vw, 641px"></p>
+<ul>
+<li><strong>HASH LM</strong>: es el hash de contraseña para equipos Windows antiguos (anteriores a Windows 2000) utilizado por la compatibilidad hacia versiones anteriores, formado por caracteres ASCII.</li>
+<li><strong>HASH NTLM</strong>: es el hash de contraseña para equipos Windows más actuales, formado por caracteres UNICODE.</li>
+</ul>
+<p>En Windows, los equipos que no están en dominio almacenan las credenciales localmente, en el fichero C:\Windows\System32\config\SAM (Security Account Manager) el cual se encuentra cifrado y se requiere del fichero SYSTEM situado en la misma carpeta para descifrarlo. Para los equipos que sí están en dominio, las credenciales&nbsp;se almacenan en el fichero NTDS.dit , ubicado en el controlador de dominio. Un ejemplo de los Hashes de las credenciales es el siguiente:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3396" src="./Mi primer Pentest – TheHackingFactory_files/THF_test_dump_credenciales.png" alt="" width="796" height="169" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_dump_credenciales.png 796w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_dump_credenciales-300x64.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_dump_credenciales-768x163.png 768w" sizes="(max-width: 796px) 100vw, 796px"></p>
+<p>Como se puede observar, son tres los usuarios que iniciaron sesión en la máquina entre los que se encuentra el usuario Administrador. Si este usuario se utiliza para gestionar otros equipos en la red, sería posible usar la técnica Pass The Hash, por ejemplo a través del módulo psexec de Metasploit, para realizar un desplazamiento horizontal, saltar a otros equipos del rango y volver a volcar credenciales.</p>
+<h2>DESPLAZAMIENTO HORIZONTAL</h2>
+<p>Los hashes de las credenciales de los usuarios nos permitirán realizar un desplazamiento horizontal a través de la técnica Pass The Hash, como veremos a continuación.</p>
+<h3>PASS THE HASH</h3>
+<p>Con esta técnica, conseguiremos autenticarnos en otros recursos de red al inyectar el hash NTLM sin tener que conocer la contraseña del usuario. Este hash se inyectará en el proceso lsass.exe de la máquina victima, dándonos acceso como ese usuario. A través del módulo psexec de Metasploit llevaríamos a cabo esta técnica:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-3603 size-full" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_passthehash-e1523611479806.png" alt="" width="982" height="450" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash-e1523611479806.png 982w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash-e1523611479806-300x137.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash-e1523611479806-768x352.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash-e1523611479806-436x200.png 436w" sizes="(max-width: 982px) 100vw, 982px"></p>
+<p>El usuario Administrador localizado y utilizado para la técnica de Pass The Hash es utilizado en más equipos, seguramente para tareas de configuración, lo que nos devuelve acceso a la máquina victima:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter wp-image-3606 size-full" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_passthehash_2-e1523611946354.png" alt="" width="782" height="204" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash_2-e1523611946354.png 782w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash_2-e1523611946354-300x78.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash_2-e1523611946354-768x200.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_passthehash_2-e1523611946354-767x200.png 767w" sizes="(max-width: 782px) 100vw, 782px"></p>
+<p>En el caso de que entre las credenciales se encontrasen las de un usuario del dominio o las del propio administrador de dominio, no necesitaríamos realizar el Pass The Hash, ya que podríamos intentar realizar un desplazamiento vertical.</p>
+<h3>INFORMACIÓN DEL DOMINIO Y USUARIOS</h3>
+<p>Hemos accedido a otra máquina utilizando Pass The Hash y al igual que antes, vamos a proceder a realizar un volcado de los hashes de usuario a ver si localizamos un usuario de dominio. Vamos a imaginar que hemos volcado los hashes de un usuario que se llama Parzival:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3619" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_mimikatz.png" alt="" width="330" height="58" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_mimikatz.png 330w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_mimikatz-300x53.png 300w" sizes="(max-width: 330px) 100vw, 330px"></p>
+<p>Vamos a obtener información del dominio a través del comando net group /DOMAIN :</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3607" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_dominio.png" alt="" width="776" height="240" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_dominio.png 776w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_dominio-300x93.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_dominio-768x238.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_dominio-647x200.png 647w" sizes="(max-width: 776px) 100vw, 776px"></p>
+<p>Observamos el dominio thackingf y varios grupos de dominio entre los que se encuentra el grupo Administradores del dominio. El siguiente paso es listar los usuarios que pertenecen a este grupo con el comando net group /DOMAIN “Administradores del dominio” :</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3608" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_usuarios.png" alt="" width="816" height="292" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_usuarios.png 816w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_usuarios-300x107.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_usuarios-768x275.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_usuarios-559x200.png 559w" sizes="(max-width: 816px) 100vw, 816px"></p>
+<h1>DESPLAZAMIENTO VERTICAL</h1>
+<p>El usuario localizado es un usuario del dominio thackingf . Habiendo identificado en la fase de descubrimiento uno de los controladores de dominio 192.168.125.125 que tiene disponible el puerto 3389, procedemos a intentar conectarnos con Parzival:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3609" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_remote.png" alt="" width="726" height="346" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_remote.png 726w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_remote-300x143.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_remote-420x200.png 420w" sizes="(max-width: 726px) 100vw, 726px"></p>
+<p>Las credenciales del usuario Parzival nos han permitido acceder al controlador de dominio a través de Remote Desktop :</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3611" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_DC-e1523613369649.png" alt="" width="655" height="391" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC-e1523613369649.png 655w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC-e1523613369649-300x179.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC-e1523613369649-335x200.png 335w" sizes="(max-width: 655px) 100vw, 655px"></p>
+<p>Una vez dentro podemos acceder a todos los usuarios del Directorio Activo y más recursos sensibles de la organización. Es lo que se conoce como el “fin del juego”:</p>
+<h1><img loading="lazy" decoding="async" class="size-full wp-image-3616 aligncenter" src="./Mi primer Pentest – TheHackingFactory_files/THF_pentest_DC_2.png" alt="" width="1062" height="267" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC_2.png 1062w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC_2-300x75.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC_2-768x193.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC_2-1024x257.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_pentest_DC_2-796x200.png 796w" sizes="(max-width: 1062px) 100vw, 1062px"></h1>
+<h1>RESUMEN</h1>
+<p>El resumen a grandes rasgos de todo el proceso de pentest que hemos llevado a cabo desde la conexión a la red interna hasta conseguir ser adminsitradores del sistema es el siguiente:</p>
+<p><img loading="lazy" decoding="async" class="aligncenter size-full wp-image-3400" src="./Mi primer Pentest – TheHackingFactory_files/THF_test_proceso_completo.png" alt="" width="1442" height="201" srcset="https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_proceso_completo.png 1442w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_proceso_completo-300x42.png 300w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_proceso_completo-768x107.png 768w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_proceso_completo-1024x143.png 1024w, https://darkandroider.github.io/thehackingfactory/assets/img/THF_test_proceso_completo-1435x200.png 1435w" sizes="(max-width: 1442px) 100vw, 1442px"></p>
+<p>Esperamos que os haya gustado.</p>
+<p><em>“Don’t give up, great things take time”.</em></p>
+<div class="apss-social-share apss-theme-4 clearfix ">
+				<div class="apss-twitter apss-single-icon">
+					<a rel="nofollow" href="https://twitter.com/intent/tweet?text=Mi%20primer%20Pentest&amp;url=https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno&amp;" title="Compartir en Twitter" target="_blank">
+						<div class="apss-icon-block clearfix">
+							<i class="fab fa-twitter"></i>
+							<span class="apss-social-text">Compartir en Twitter</span><span class="apss-share">Tweet</span>
+						</div>
+											</a>
+				</div>
+								<div class="apss-linkedin apss-single-icon">
+					<a rel="nofollow" title="Compartir en Linkedin" target="_blank" href="http://www.linkedin.com/sharing/share-offsite/?url=https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno">
+						<div class="apss-icon-block clearfix"><i class="fab fa-linkedin"></i>
+							<span class="apss-social-text">Compartir en Linkedin</span>
+							<span class="apss-share">Compartir</span>
+						</div>
+					</a>
+				</div>
+				</div>			</div><!-- .entry-content -->
+
+	<footer class="entry-footer">
+		<span class="cat-links">Publicado en <a href="https://thehackingfactory.com/category/test-de-intrusion" rel="category tag">Test de intrusión</a>, <a href="https://thehackingfactory.com/category/windows" rel="category tag">Windows</a></span><span class="tags-links">Etiquetado <a href="https://thehackingfactory.com/tag/auditoria" rel="tag">auditoria</a>, <a href="https://thehackingfactory.com/tag/pentest" rel="tag">Pentest</a>, <a href="https://thehackingfactory.com/tag/test-de-intrusion" rel="tag">Test de intrusión</a>, <a href="https://thehackingfactory.com/tag/windows" rel="tag">Windows</a></span>	</footer><!-- .entry-footer -->
+</article><!-- #post-## -->
+
+			
+	<nav class="navigation post-navigation" aria-label="Entradas">
+		<h2 class="screen-reader-text">Navegación de entradas</h2>
+		<div class="nav-links"><div class="nav-previous"><a href="https://thehackingfactory.com/highway-to-shell" rel="prev"><span>Anterior</span> Highway to Shell</a></div><div class="nav-next"><a href="https://thehackingfactory.com/bypass-de-certificate-pinning" rel="next"><span>Siguiente</span> Bypass de Certificate Pinning</a></div></div>
+	</nav>
+			
+<div id="comments" class="comments-area">
+
+	
+	
+	
+		<div id="respond" class="comment-respond">
+		<h3 id="reply-title" class="comment-reply-title">Deja una respuesta <small><a rel="nofollow" id="cancel-comment-reply-link" href="https://thehackingfactory.com/mi-primer-test-de-intrusion-test-interno#respond" style="display:none;">Cancelar la respuesta</a></small></h3><form action="https://thehackingfactory.com/wp-comments-post.php" method="post" id="commentform" class="comment-form" novalidate=""><p class="comment-notes"><span id="email-notes">Tu dirección de correo electrónico no será publicada.</span> <span class="required-field-message">Los campos obligatorios están marcados con <span class="required">*</span></span></p><p class="comment-form-comment"><label for="comment">Comentario <span class="required">*</span></label> <textarea autocomplete="new-password" id="comment" name="db85c8ab68" cols="45" rows="8" maxlength="65525" required=""></textarea><textarea id="a6404560e930b1ad4a81f50b91a235b1" aria-label="hp-comment" aria-hidden="true" name="comment" autocomplete="new-password" style="padding:0 !important;clip:rect(1px, 1px, 1px, 1px) !important;position:absolute !important;white-space:nowrap !important;height:1px !important;width:1px !important;overflow:hidden !important;" tabindex="-1"></textarea><script data-noptimize="">document.getElementById("comment").setAttribute( "id", "a6404560e930b1ad4a81f50b91a235b1" );document.getElementById("db85c8ab68").setAttribute( "id", "comment" );</script></p><p class="comment-form-author"><label for="author">Nombre <span class="required">*</span></label> <input id="author" name="author" type="text" value="" size="30" maxlength="245" autocomplete="name" required=""></p>
+<p class="comment-form-email"><label for="email">Correo electrónico <span class="required">*</span></label> <input id="email" name="email" type="email" value="" size="30" maxlength="100" aria-describedby="email-notes" autocomplete="email" required=""></p>
+<p class="comment-form-url"><label for="url">Web</label> <input id="url" name="url" type="url" value="" size="30" maxlength="200" autocomplete="url"></p>
+<div class="gglcptch gglcptch_v2"><div id="gglcptch_recaptcha_2824582849" class="gglcptch_recaptcha"><div style="width: 304px; height: 78px;"><div><iframe title="reCAPTCHA" width="304" height="78" role="presentation" name="a-1j3hxt5i8g3v" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Mi primer Pentest – TheHackingFactory_files/anchor.html"></iframe></div><textarea id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px; height: 40px; border: 1px solid rgb(193, 193, 193); margin: 10px 25px; padding: 0px; resize: none; display: none;"></textarea></div><iframe style="display: none;" src="./Mi primer Pentest – TheHackingFactory_files/saved_resource(1).html"></iframe></div>
+				<noscript>
+					<div style="width: 302px;">
+						<div style="width: 302px; height: 422px; position: relative;">
+							<div style="width: 302px; height: 422px; position: absolute;">
+								<iframe src="https://www.google.com/recaptcha/api/fallback?k=6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5" frameborder="0" scrolling="no" style="width: 302px; height:422px; border-style: none;"></iframe>
+							</div>
+						</div>
+						<div style="border-style: none; bottom: 12px; left: 25px; margin: 0px; padding: 0px; right: 25px; background: #f9f9f9; border: 1px solid #c1c1c1; border-radius: 3px; height: 60px; width: 300px;">
+							<input type="hidden" id="g-recaptcha-response" name="g-recaptcha-response" class="g-recaptcha-response" style="width: 250px !important; height: 40px !important; border: 1px solid #c1c1c1 !important; margin: 10px 25px !important; padding: 0px !important; resize: none !important;">
+						</div>
+					</div>
+				</noscript></div><p class="form-submit"><input name="submit" type="submit" id="submit" class="submit" value="Publicar el comentario"> <input type="hidden" name="comment_post_ID" value="3367" id="comment_post_ID">
+<input type="hidden" name="comment_parent" id="comment_parent" value="0">
+</p><p style="display: none !important;" class="akismet-fields-container" data-prefix="ak_"><label>Δ<textarea name="ak_hp_textarea" cols="45" rows="8" maxlength="100"></textarea></label><input type="hidden" id="ak_js_1" name="ak_js" value="1729593864931"><script>document.getElementById( "ak_js_1" ).setAttribute( "value", ( new Date() ).getTime() );</script></p></form>	</div><!-- #respond -->
+	
+</div><!-- #comments -->
+
+		
+		</main><!-- #main -->
+	</div><!-- #primary -->
+
+
+
+	</div><!-- #content -->
+
+	<footer id="colophon" class="site-footer" role="contentinfo" style="background-image: url(&#39;https://darkandroider.github.io/thehackingfactory/assets/img/cropped-cropped-TheHackingFactoryAzul.png&#39;)">
+
+			<div id="tertiary" class="widget-area footer-widget-area" role="complementary">
+				    <div id="widget-area-2" class="widget-area">
+		        <aside id="text-3" class="widget widget_text"><h2 class="widget-title">¿Quienes somos?</h2>			<div class="textwidget"><div style="width:100%;height:200px;float:left;padding-right:50px;"><img src="./Mi primer Pentest – TheHackingFactory_files/9ff48bbe3cc7b8af20e8fe1567798630.png" width="25%"> Darko: Entusiasta de la informática y en especial de la seguridad informática que considero mi principal motivación lo que me lleva a querer aprender más y más. </div>
+<div style="width:100%;height:300px;float:left;padding-right:50px;padding-top:50px;">
+</div>
+</div>
+		</aside><aside id="search-2" class="widget widget_search"><h2 class="widget-title">Buscador</h2><form role="search" method="get" class="search-form" action="https://thehackingfactory.com/">
+				<label>
+					<span class="screen-reader-text">Buscar:</span>
+					<input type="search" class="search-field" placeholder="Buscar …" value="" name="s">
+				</label>
+				<input type="submit" class="search-submit" value="Buscar">
+			</form></aside>		    </div>
+		
+				    <div id="widget-area-3" class="widget-area">
+		        <aside id="text-4" class="widget widget_text">			<div class="textwidget"><div style="font-size:15px;">
+<b>Términos generales y condiciones para https://thehackingfactory.com/</b><br>
+
+1. Toda la información proporcionada en este sitio son para fines educativos. El sitio no se hace responsable en ningún caso de cualquier mal uso de la información.<br>
+
+2. La realización de las técnicas detalladas en los artículos de este sitio sin permiso es ilegal.<br>
+
+3. Todas las imágenes utilizadas se encuentran bajo licencias gratuitas para usos comerciales.
+</div></div>
+		</aside><aside id="archives-2" class="widget widget_archive"><h2 class="widget-title">Historico</h2>
+			<ul>
+					<li><a href="https://thehackingfactory.com/2021/08">agosto 2021</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2021/07">julio 2021</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/12">diciembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/09">septiembre 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/07">julio 2020</a><span class="post-count">(2)</span></li>
+	<li><a href="https://thehackingfactory.com/2020/02">febrero 2020</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2019/02">febrero 2019</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/10">octubre 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/04">abril 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/03">marzo 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2018/01">enero 2018</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/10">octubre 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/08">agosto 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/07">julio 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/06">junio 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/05">mayo 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/04">abril 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/03">marzo 2017</a><span class="post-count">(3)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/02">febrero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2017/01">enero 2017</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/12">diciembre 2016</a><span class="post-count">(1)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/11">noviembre 2016</a><span class="post-count">(4)</span></li>
+	<li><a href="https://thehackingfactory.com/2016/10">octubre 2016</a><span class="post-count">(6)</span></li>
+			</ul>
+
+			</aside>		    </div>
+		
+			</div><!-- #tertiary -->
+
+		<div class="secondary-links"><ul id="menu-menu-principal" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-10"><a href="https://thehackingfactory.com/">Inicio</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-11"><a href="https://thehackingfactory.com/category/uncategorized">Categorias</a></li>
+</ul></div>
+		<div class="site-info">
+			<a href="http://wordpress.org/">Funciona con WordPress</a>
+			<span class="sep"> · </span>
+			Tema: Pique por <a href="http://wordpress.com/themes" rel="designer">WordPress.com</a>.    </div><!-- .site-info -->
+
+	</footer><!-- #colophon -->
+</div><!-- #page -->
+
+<!-- Cookie Bar -->
+<div id="cookie-law-bar" style="bottom:0;background:#363d4d;color:#fff;">The Hacking Factory utiliza cookies, por lo que para continuar navegando y aprendiendo, deberás aceptar el <a href="http://www.aboutcookies.org/" target="_blank"> uso de cookies</a> en la página.<button id="cookie-law-btn" style="background:#4caf50;color:#fff;" onclick="clb_accept();">Agree</button></div>
+<!-- End Cookie Bar --><link rel="stylesheet" id="gglcptch-css" href="./Mi primer Pentest – TheHackingFactory_files/gglcptch.css" type="text/css" media="all">
+<script type="text/javascript" id="apss-frontend-mainjs-js-extra">
+/* <![CDATA[ */
+var frontend_ajax_object = {"ajax_url":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","ajax_nonce":"5cfbef1978"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/frontend.js.descarga" id="apss-frontend-mainjs-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/jquery.waypoints.min.js.descarga" id="waypoints-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/navigation.js.descarga" id="pique-navigation-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/skip-link-focus-fix.js.descarga" id="pique-skip-link-focus-fix-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/header.js.descarga" id="pique-header-js"></script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/comment-reply.min.js.descarga" id="comment-reply-js" async="async" data-wp-strategy="async"></script>
+<script type="text/javascript" id="wp_slimstat-js-extra">
+/* <![CDATA[ */
+var SlimStatParams = {"ajaxurl":"https:\/\/thehackingfactory.com\/wp-admin\/admin-ajax.php","baseurl":"\/","dnt":"noslimstat,ab-item","ci":"YTo0OntzOjEyOiJjb250ZW50X3R5cGUiO3M6NDoicG9zdCI7czo4OiJjYXRlZ29yeSI7czoxNjoiNTEsOSw1MCw1Myw1MiwxNSI7czoxMDoiY29udGVudF9pZCI7aTozMzY3O3M6NjoiYXV0aG9yIjtzOjEzOiJkYXJrYW5kcm9pZGVyIjt9.7a32a72f343a52b16f07d30efae3408b"};
+/* ]]> */
+</script>
+<script defer="" type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/wp-slimstat.min.js.descarga" id="wp_slimstat-js"></script>
+<script type="text/javascript" data-cfasync="false" async="async" defer="defer" src="./Mi primer Pentest – TheHackingFactory_files/api.js.descarga" id="gglcptch_api-js"></script>
+<script type="text/javascript" id="gglcptch_script-js-extra">
+/* <![CDATA[ */
+var gglcptch = {"options":{"version":"v2","sitekey":"6LenzQkUAAAAAO32vkDT-l0M7aey_9bXClOGJte5","error":"<strong>Advertencia<\/strong>:&nbsp;Se ha encontrado m\u00e1s de un reCAPTCHA en el formulario actual. Por favor, elimina todos los campos innecesarios de reCAPTCHA para que funcione correctamente.","disable":0,"theme":"light"},"vars":{"visibility":false}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./Mi primer Pentest – TheHackingFactory_files/script.js.descarga" id="gglcptch_script-js"></script>
+
+
+
+<div style="background-color: rgb(255, 255, 255); border: 1px solid rgb(204, 204, 204); box-shadow: rgba(0, 0, 0, 0.2) 2px 2px 3px; position: absolute; transition: visibility linear 0.3s, opacity 0.3s linear; opacity: 0; visibility: hidden; z-index: 2000000000; left: 0px; top: -10000px;"><div style="width: 100%; height: 100%; position: fixed; top: 0px; left: 0px; z-index: 2000000000; background-color: rgb(255, 255, 255); opacity: 0.05;"></div><div class="g-recaptcha-bubble-arrow" style="border: 11px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -11px; z-index: 2000000000;"></div><div class="g-recaptcha-bubble-arrow" style="border: 10px solid transparent; width: 0px; height: 0px; position: absolute; pointer-events: none; margin-top: -10px; z-index: 2000000000;"></div><div style="z-index: 2000000000; position: relative;"><iframe title="El reCAPTCHA caduca dentro de dos minutos" name="c-1j3hxt5i8g3v" frameborder="0" scrolling="no" sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-top-navigation allow-modals allow-popups-to-escape-sandbox allow-storage-access-by-user-activation" src="./Mi primer Pentest – TheHackingFactory_files/bframe.html" style="width: 100%; height: 100%;"></iframe></div></div></body></html>

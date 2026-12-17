@@ -1,0 +1,1149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090e18">
+<title>TheHackingFactory — Knowledge Base</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root{
+  color-scheme:dark;
+  --bg:#090e18;
+  --panel:#101827;
+  --panel2:#141f30;
+  --line:#243248;
+  --muted:#8b9bb1;
+  --text:#e8eef7;
+  --accent:#36d6a0;
+  --accent2:#17a8bd;
+  --orange:#f5b75b;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:radial-gradient(ellipse at 75% -15%,#18304a 0,transparent 42%),var(--bg);
+  color:var(--text);
+  font-family:Inter,system-ui,sans-serif;
+  min-height:100vh;
+}
+
+button,input{font:inherit}
+button{cursor:pointer}
+
+.app{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:310px minmax(0,1fr);
+}
+
+.sidebar{
+  height:100vh;
+  position:sticky;
+  top:0;
+  background:rgba(12,19,31,.94);
+  border-right:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+}
+
+.brand{
+  padding:25px 22px 22px;
+  border-bottom:1px solid var(--line);
+}
+
+.brandline{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo{
+  width:250px;
+  height:98px;
+  object-fit:contain;
+  flex-shrink:0;
+  color:#fff;
+}
+
+.logo_ant{
+  width:39px;
+  height:39px;
+  border:1px solid #2a8b7b;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:var(--accent);
+  font:500 19px 'DM Mono';
+  background:#102b2c;
+  box-shadow:0 0 24px #36d6a01a;
+}
+
+.logo_img{
+  width:30px;
+  height:30px;
+  object-fit:contain;
+  flex-shrink:0;
+}
+
+.brand h1{
+  font-size:15px;
+  letter-spacing:.11em;
+  margin:0;
+  font-weight:800;
+}
+
+.brand p{
+  margin:8px 0 0 51px;
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:.02em;
+}
+
+.side-tools{
+  padding:18px 15px 12px;
+}
+
+/* CATEGORÍAS */
+.categories{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-bottom:14px;
+}
+
+.category-filter{
+  border:1px solid var(--line);
+  background:#0b1320;
+  color:var(--muted);
+  padding:6px 10px;
+  border-radius:20px;
+  font-size:11px;
+  cursor:pointer;
+  transition:all .2s ease;
+}
+
+.category-filter:hover{
+  color:var(--accent);
+  border-color:#2f9d86;
+  background:#102b2c;
+}
+
+.category-filter.active{
+  background:#123b35;
+  color:var(--accent);
+  border-color:#2f9d86;
+}
+
+.search{position:relative;display:block}
+
+.search input{
+  width:100%;
+  padding:11px 12px 11px 36px;
+  background:#0b1320;
+  border:1px solid var(--line);
+  border-radius:9px;
+  color:var(--text);
+  outline:none;
+  font-size:12px;
+}
+
+.search input:focus{border-color:#2f9d86}
+
+.search span{
+  position:absolute;
+  left:12px;
+  top:9px;
+  color:var(--muted);
+}
+
+.side-heading{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:15px 20px 9px;
+  color:#71849e;
+  font:500 10px 'DM Mono';
+  letter-spacing:.13em;
+  text-transform:uppercase;
+}
+
+.count{color:#8ea0b8}
+
+.article-list{
+  overflow:auto;
+  padding:0 10px 20px;
+  flex:1;
+}
+
+.article-item{
+  width:100%;
+  text-align:left;
+  background:transparent;
+  border:1px solid transparent;
+  color:inherit;
+  padding:12px 11px;
+  border-radius:9px;
+  margin:2px 0;
+  display:block;
+  transition:.18s;
+}
+
+.article-item:hover{background:#121e2e}
+
+.article-item.active{
+  background:linear-gradient(100deg,#12312f,#142333);
+  border-color:#24564e;
+}
+
+.article-item .item-title{
+  display:block;
+  font-size:12px;
+  font-weight:600;
+  line-height:1.45;
+}
+
+.article-item .item-meta{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  margin-top:7px;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.dot{
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--accent);
+  display:inline-block;
+  flex-shrink:0;
+}
+
+.main{
+  min-width:0;
+  padding:0 0 60px;
+}
+
+.topbar{
+  height:66px;
+  border-bottom:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 clamp(22px,5vw,76px);
+  background:#0b1220a8;
+  backdrop-filter:blur(14px);
+}
+
+.crumb{
+  font:11px 'DM Mono';
+  color:var(--muted);
+}
+
+.crumb b{
+  color:var(--accent);
+  font-weight:500;
+}
+
+.top-right{
+  font-size:10px;
+  color:#8292a8;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.status{
+  width:7px;
+  height:7px;
+  background:var(--accent);
+  border-radius:50%;
+  box-shadow:0 0 10px #36d6a0;
+}
+
+.content{
+  max-width:1050px;
+  margin:0 auto;
+  padding:52px clamp(22px,5vw,76px);
+}
+
+.eyebrow{
+  font:11px 'DM Mono';
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+
+.eyebrow:before{
+  content:"";
+  height:1px;
+  width:23px;
+  background:var(--accent);
+}
+
+h2{
+  font-size:clamp(30px,4vw,48px);
+  letter-spacing:-.045em;
+  line-height:1.12;
+  margin:18px 0 16px;
+  max-width:850px;
+}
+
+.lead{
+  color:#a7b5c8;
+  font-size:16px;
+  line-height:1.8;
+  max-width:780px;
+}
+
+.meta-row{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  margin:25px 0 34px;
+  color:#8191a8;
+  font-size:11px;
+}
+
+.tag{
+  border:1px solid #284253;
+  background:#10212c;
+  color:#8edec8;
+  border-radius:5px;
+  padding:5px 8px;
+  font:10px 'DM Mono';
+  text-transform:uppercase;
+}
+
+.hero{
+  height:220px;
+  border:1px solid #263c4b;
+  border-radius:14px;
+  background:linear-gradient(110deg,#102a32,#132238 65%,#18243a);
+  position:relative;
+  overflow:hidden;
+  margin:30px 0 38px;
+  display:flex;
+  align-items:center;
+  padding:34px;
+}
+
+.hero:after{
+  content:"";
+  position:absolute;
+  width:330px;
+  height:330px;
+  border:1px solid #36d6a022;
+  border-radius:50%;
+  right:5%;
+  top:-90px;
+  box-shadow:0 0 0 30px #36d6a00a,0 0 0 65px #36d6a008;
+}
+
+.hero-code{
+  font:12px/2 'DM Mono';
+  color:#87a69f;
+  position:relative;
+  z-index:1;
+}
+
+.hero-code strong{
+  color:var(--accent);
+  font-weight:400;
+}
+
+.article-body{
+  font-size:15px;
+  line-height:1.9;
+  color:#bdc9d8;
+  max-width:790px;
+}
+
+.article-body h1,
+.article-body h2,
+.article-body h3,
+.article-body h4{
+  color:#edf4fc;
+  letter-spacing:-.02em;
+  margin:34px 0 10px;
+}
+
+.article-body h1{font-size:30px}
+.article-body h2{font-size:26px}
+.article-body h3{font-size:22px}
+.article-body h4{font-size:18px}
+
+.article-body p{margin:0 0 18px}
+
+.article-body a{color:var(--accent)}
+
+.article-body img{
+  max-width:100%;
+  height:auto;
+  border-radius:9px;
+}
+
+.article-body pre{
+  white-space:pre-wrap;
+  overflow:auto;
+  background:#080e18;
+  border:1px solid var(--line);
+  padding:18px;
+  border-radius:10px;
+  color:#a6e9d7;
+  font:12px/1.7 'DM Mono';
+}
+
+.article-body code{
+  font:12px 'DM Mono';
+  background:#172438;
+  border:1px solid #26364b;
+  border-radius:4px;
+  padding:3px 6px;
+  color:#a6e9d7;
+}
+
+.article-body blockquote{
+  border-left:2px solid var(--accent);
+  margin:20px 0;
+  padding:10px 20px;
+  background:#111d2b;
+}
+
+.article-body table{
+  display:block;
+  max-width:100%;
+  overflow-x:auto;
+  border-collapse:collapse;
+}
+
+.article-body th,
+.article-body td{
+  border:1px solid var(--line);
+  padding:9px 12px;
+}
+
+.notice{
+  margin-top:42px;
+  border-left:2px solid var(--orange);
+  background:#171d28;
+  padding:15px 18px;
+  color:#aab6c6;
+  font-size:11px;
+  line-height:1.7;
+}
+
+.notice strong{color:#f4c77e}
+
+.source{
+  margin-top:28px;
+  padding-top:20px;
+  border-top:1px solid var(--line);
+  font-size:11px;
+  color:var(--muted);
+}
+
+.source a{
+  color:var(--accent);
+  text-decoration:none;
+}
+
+.source a:hover{text-decoration:underline}
+
+.empty{
+  min-height:70vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:30px;
+}
+
+.empty-icon{
+  font:44px 'DM Mono';
+  color:var(--accent);
+  margin-bottom:20px;
+}
+
+.empty h2{
+  font-size:28px;
+  margin:0 0 12px;
+}
+
+.empty p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+  max-width:420px;
+}
+
+.mobile-menu{
+  display:none;
+  border:1px solid var(--line);
+  background:#111c2c;
+  color:var(--text);
+  padding:7px 10px;
+  border-radius:7px;
+}
+
+.error{
+  color:#f5b75b;
+  font-size:13px;
+  padding:20px;
+  border:1px solid #66502d;
+  border-radius:9px;
+  background:#211b12;
+}
+
+/* IMÁGENES AMPLIABLES */
+.article-body img{
+  cursor:zoom-in;
+  transition:filter .2s ease;
+}
+
+.article-body img:hover{
+  filter:brightness(.85);
+}
+
+/* Contenedor de imagen y lupa */
+.article-body .image-zoom{
+  position:relative;
+  display:inline-block;
+  max-width:100%;
+  line-height:0;
+  cursor:zoom-in;
+}
+
+.article-body .image-zoom img{
+  display:block;
+}
+
+.article-body .image-zoom::after{
+  content:"⌕";
+  position:absolute;
+  top:12px;
+  right:12px;
+  width:36px;
+  height:36px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  font-size:25px;
+  line-height:1;
+  background:rgba(0,0,0,.75);
+  border-radius:50%;
+  opacity:0;
+  transition:opacity .2s ease;
+  pointer-events:none;
+}
+
+.article-body .image-zoom:hover::after{
+  opacity:1;
+}
+
+/* VISOR AMPLIADO */
+.image-lightbox{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:30px;
+  background:rgba(0,0,0,.92);
+  cursor:zoom-out;
+}
+
+.image-lightbox.active{
+  display:flex;
+}
+
+.image-lightbox img{
+  max-width:95vw;
+  max-height:92vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border-radius:6px;
+  box-shadow:0 0 40px rgba(0,0,0,.5);
+  cursor:default;
+}
+
+@media(max-width:800px){
+  .app{grid-template-columns:1fr}
+
+  .sidebar{
+    position:fixed;
+    z-index:5;
+    left:0;
+    top:0;
+    bottom:0;
+    width:min(310px,86vw);
+    height:100dvh;
+    transform:translateX(-102%);
+    transition:transform .22s;
+    box-shadow:20px 0 50px #0008;
+  }
+
+  .sidebar.open{transform:translateX(0)}
+
+  .mobile-menu{display:inline-flex}
+
+  .topbar{padding:0 18px}
+
+  .content{padding-top:35px}
+
+  .top-right{display:none}
+}
+
+@media(min-width:801px){
+  .sidebar{transform:none!important}
+}
+</style>
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="brand">
+    <div class="brandline">
+      <img src="./assets/img/logo_horizontal.png" class="logo" alt="TheHackingFactory">
+    </div>
+    <p>Security research · Knowledge base</p>
+  </div>
+
+  <div class="side-tools">
+    <div id="categories" class="categories"></div>
+
+    <label class="search">
+      <span>⌕</span>
+      <input id="search" type="search" placeholder="Buscar artículos...">
+    </label>
+  </div>
+
+  <div class="side-heading">
+    <span>Biblioteca</span>
+    <span class="count" id="count">CARGANDO...</span>
+  </div>
+
+  <nav class="article-list" id="articleList" aria-label="Artículos">
+    <div style="padding:18px;color:#8494aa;font-size:12px">
+      Cargando biblioteca...
+    </div>
+  </nav>
+
+</aside>
+
+<main class="main">
+
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:12px">
+      <button class="mobile-menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+      <div class="crumb">
+        THF <span style="color:#53647a">/</span>
+        <b id="crumb">BIBLIOTECA</b>
+      </div>
+    </div>
+
+    <div class="top-right">
+      <span class="status"></span>
+      KNOWLEDGE BASE
+      <span style="color:#42536a">·</span>
+      LOCAL
+    </div>
+  </header>
+
+  <section id="viewer" class="content">
+    <div class="empty">
+      <div>
+        <div class="empty-icon">⌁</div>
+        <h2>Cargando biblioteca</h2>
+        <p>Preparando los artículos de TheHackingFactory...</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+</div>
+
+<!-- VISOR DE IMÁGENES: debe existir antes de ejecutar el JavaScript -->
+<div class="image-lightbox" id="imageLightbox" aria-label="Imagen ampliada">
+  <img src="" alt="">
+</div>
+
+<script>
+"use strict";
+
+let articles = [];
+let selected = -1;
+let selectedCategory = "Todas";
+
+const list = document.getElementById("articleList");
+const viewer = document.getElementById("viewer");
+const search = document.getElementById("search");
+
+const lightbox = document.getElementById("imageLightbox");
+const lightboxImg = lightbox.querySelector("img");
+
+// Escapar HTML para evitar insertar contenido interpretado como etiquetas.
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  }[char]));
+}
+
+function getCategories(article) {
+  const categories = Array.isArray(article.category)
+    ? article.category
+    : article.category
+      ? [article.category]
+      : [];
+
+  return categories
+    .map(category => String(category).trim())
+    .filter(Boolean);
+}
+
+// Obtener y dibujar las categorías únicas.
+function renderCategories() {
+  const container = document.getElementById("categories");
+
+  const categories = [
+    ...new Set(
+      articles.flatMap(article => getCategories(article))
+    )
+  ].sort((a, b) => a.localeCompare(b, "es"));
+
+  const allCategories = ["Todas", ...categories];
+
+  container.innerHTML = allCategories.map(category => `
+    <button
+      class="category-filter ${
+        category.toLowerCase() === selectedCategory.toLowerCase()
+          ? "active"
+          : ""
+      }"
+      data-category="${escapeHTML(category)}"
+      type="button">
+      ${escapeHTML(category)}
+    </button>
+  `).join("");
+
+  container.querySelectorAll(".category-filter").forEach(button => {
+    button.addEventListener("click", () => {
+      selectedCategory = button.dataset.category;
+      renderCategories();
+      renderList();
+    });
+  });
+}
+
+// Interpretación de fechas en español e ISO.
+function parseDate(value) {
+  if (!value) return null;
+
+  const months = {
+    enero:0, febrero:1, marzo:2, abril:3,
+    mayo:4, junio:5, julio:6, agosto:7,
+    septiembre:8, octubre:9, noviembre:10,
+    diciembre:11
+  };
+
+  const text = String(value).toLowerCase().trim();
+
+  const spanish = text.match(
+    /^(\d{1,2})\s+de?\s+([a-záéíóú]+),?\s+(\d{4})$/
+  );
+
+  if (spanish) {
+    const month = months[spanish[2].replace("é","e")];
+
+    if (month !== undefined) {
+      return new Date(
+        Number(spanish[3]),
+        month,
+        Number(spanish[1])
+      ).getTime();
+    }
+  }
+
+  const parsed = Date.parse(value);
+  return Number.isNaN(parsed) ? null : parsed;
+}
+
+// Cargar catálogo JSON.
+async function loadArticles() {
+  try {
+    const response = await fetch("./articles.json", {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error(
+        "No se pudo cargar articles.json. HTTP " + response.status
+      );
+    }
+
+    const data = await response.json();
+
+    articles = Array.isArray(data) ? data : data.articles;
+
+    if (!Array.isArray(articles)) {
+      throw new Error("El JSON no contiene un array de artículos.");
+    }
+
+    // Ordenar por fecha descendente cuando las fechas son interpretables.
+    articles.sort((a, b) => {
+      const dateA = parseDate(a.date);
+      const dateB = parseDate(b.date);
+
+      if (dateA === null || dateB === null) return 0;
+      return dateB - dateA;
+    });
+
+    renderCategories();
+
+    if (articles.length > 0) {
+      selected = 0;
+      renderList();
+      renderArticle();
+    } else {
+      renderList();
+      renderArticle();
+    }
+
+  } catch (error) {
+    console.error("Error en loadArticles():", error);
+
+    document.getElementById("count").textContent = "ERROR";
+
+    list.innerHTML = `
+      <div style="padding:18px;color:#f5b75b;font-size:12px">
+        ${escapeHTML(error.message)}
+      </div>
+    `;
+
+    viewer.innerHTML = `
+      <div class="empty">
+        <div>
+          <div class="empty-icon">!</div>
+          <h2>Error cargando biblioteca</h2>
+          <p>${escapeHTML(error.message)}</p>
+        </div>
+      </div>
+    `;
+  }
+}
+
+// Dibujar listado de artículos aplicando búsqueda y categoría.
+function renderList() {
+  const query = search.value.trim().toLowerCase();
+
+  const filtered = articles
+    .map((article, index) => ({ ...article, index }))
+    .filter(article => {
+      const categories = getCategories(article);
+
+      const text = [
+        article.title,
+        categories.join(" "),
+        article.summary,
+        article.date
+      ].join(" ").toLowerCase();
+
+      const matchesSearch = text.includes(query);
+
+      const matchesCategory =
+        selectedCategory === "Todas" ||
+        categories.some(category =>
+          category.toLowerCase() === selectedCategory.trim().toLowerCase()
+        );
+
+      return matchesSearch && matchesCategory;
+    });
+
+  list.innerHTML = "";
+
+  if (!filtered.length) {
+    list.innerHTML = `
+      <div style="padding:18px;color:#8494aa;font-size:12px">
+        No hay artículos que coincidan.
+      </div>
+    `;
+  }
+
+  filtered.forEach(article => {
+    const button = document.createElement("button");
+    const categories = getCategories(article);
+
+    button.className =
+      "article-item" +
+      (article.index === selected ? " active" : "");
+
+    button.innerHTML = `
+      <span class="item-title">
+        ${escapeHTML(article.title)}
+      </span>
+
+      <span class="item-meta">
+        <span class="dot"></span>
+        ${escapeHTML(categories.join(" - ") || "Artículo")}
+        <span>·</span>
+        ${escapeHTML(article.date || "")}
+      </span>
+    `;
+
+    button.addEventListener("click", () => {
+      selected = article.index;
+      renderList();
+      renderArticle();
+      document.getElementById("sidebar").classList.remove("open");
+    });
+
+    list.appendChild(button);
+  });
+
+  document.getElementById("count").textContent =
+    filtered.length + " ARTÍCULOS";
+}
+
+// Añadir el contenedor visual de lupa a las imágenes del artículo.
+function enableImageZoom() {
+  viewer.querySelectorAll(".article-body img").forEach(img => {
+    if (img.closest(".image-zoom")) return;
+
+    const wrapper = document.createElement("span");
+    wrapper.className = "image-zoom";
+
+    img.parentNode.insertBefore(wrapper, img);
+    wrapper.appendChild(img);
+  });
+}
+
+// Cargar contenido HTML de cada artículo.
+async function renderArticle() {
+  const article = articles[selected];
+
+  if (!article) {
+    viewer.innerHTML = `
+      <div class="empty">
+        <div>
+          <div class="empty-icon">⌁</div>
+          <h2>Tu biblioteca</h2>
+          <p>No hay artículos disponibles.</p>
+        </div>
+      </div>
+    `;
+    return;
+  }
+
+  const currentSelection = selected;
+  const categories = getCategories(article);
+  const categoryText = categories.join(" - ") || "Artículo";
+
+  document.getElementById("crumb").textContent =
+    categoryText.toUpperCase();
+
+  viewer.innerHTML = `
+    <div class="eyebrow">
+      TheHackingFactory
+      <span style="color:#71849e">/</span>
+      ${escapeHTML(categoryText)}
+    </div>
+
+    <h2>${escapeHTML(article.title)}</h2>
+
+    <p class="lead">
+      ${escapeHTML(article.summary || "")}
+    </p>
+
+    <div class="meta-row">
+      <span>◷ &nbsp;${escapeHTML(article.date || "")}</span>
+      <span>✦ &nbsp;TheHackingFactory</span>
+      ${categories.map(category => `
+        <span class="tag">${escapeHTML(category)}</span>
+      `).join("")}
+    </div>
+
+    <div class="hero">
+      <div class="hero-code">
+        <div><strong>root@thf</strong>:~# cat knowledge.md</div>
+        <div>ACCESSING ARTICLE DATABASE...</div>
+        <div style="color:#36d6a0">[ OK ] CONTENT LOADED</div>
+        <div style="color:#667f91">— security research / notes / learning —</div>
+      </div>
+    </div>
+
+    <article class="article-body">
+      <p>Cargando contenido...</p>
+    </article>
+
+    <div class="notice">
+      <strong>Uso responsable.</strong>
+      El contenido de esta biblioteca tiene fines educativos.
+      Realiza pruebas de seguridad únicamente sobre sistemas propios
+      o para los que tengas autorización expresa.
+    </div>
+  `;
+
+  const body = viewer.querySelector(".article-body");
+
+  if (article.path) {
+    try {
+      const response = await fetch("./" + article.path, {
+        cache: "no-store"
+      });
+
+      if (!response.ok) {
+        throw new Error("HTTP " + response.status);
+      }
+
+      const html = await response.text();
+
+      if (currentSelection !== selected) return;
+
+      const doc = new DOMParser().parseFromString(html, "text/html");
+
+      const content =
+        doc.querySelector("article") ||
+        doc.querySelector("main") ||
+        doc.querySelector(".post-content") ||
+        doc.querySelector(".entry-content") ||
+        doc.querySelector(".content") ||
+        doc.body;
+
+      content.querySelectorAll(
+        "script,style,iframe,object,embed,form,link,meta,noscript"
+      ).forEach(element => element.remove());
+
+      content.querySelectorAll("*").forEach(element => {
+        [...element.attributes].forEach(attribute => {
+          if (
+            /^on/i.test(attribute.name) ||
+            (
+              ["href", "src", "xlink:href"].includes(attribute.name) &&
+              /^\s*javascript:/i.test(attribute.value)
+            )
+          ) {
+            element.removeAttribute(attribute.name);
+          }
+        });
+      });
+
+      body.innerHTML = content.innerHTML;
+
+      if (!body.innerHTML.trim()) {
+        body.innerHTML = "<p>El artículo no contiene contenido visible.</p>";
+      }
+
+      enableImageZoom();
+
+    } catch (error) {
+      console.error("Error cargando artículo:", error);
+
+      if (currentSelection !== selected) return;
+
+      body.innerHTML = `
+        <div class="error">
+          No se ha podido cargar este artículo.
+          <br><br>
+          Ruta: <code>${escapeHTML(article.path)}</code>
+          <br>
+          Error: ${escapeHTML(error.message)}
+        </div>
+      `;
+    }
+
+  } else if (article.body) {
+    body.innerHTML = article.body;
+    enableImageZoom();
+
+  } else {
+    body.innerHTML = `
+      <p>Este artículo no tiene una ruta de contenido definida.</p>
+    `;
+  }
+
+  if (currentSelection !== selected) return;
+
+  if (article.url) {
+    const source = document.createElement("div");
+    source.className = "source";
+    source.textContent = "Artículo original: ";
+
+    const link = document.createElement("a");
+    link.href = article.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = article.url;
+
+    source.appendChild(link);
+    viewer.querySelector(".notice").before(source);
+  }
+}
+
+// AMPLIAR IMÁGENES
+// Delegación de eventos: funciona con imágenes cargadas dinámicamente.
+document.addEventListener("click", function(event) {
+  const img = event.target.closest(".article-body img");
+
+  if (img) {
+    event.preventDefault();
+    event.stopPropagation();
+
+    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.alt = img.alt || "";
+    lightbox.classList.add("active");
+
+    return;
+  }
+
+  // Cerrar al pulsar sobre el fondo oscuro.
+  if (event.target === lightbox) {
+    closeLightbox();
+  }
+});
+
+function closeLightbox() {
+  lightbox.classList.remove("active");
+  lightboxImg.src = "";
+}
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && lightbox.classList.contains("active")) {
+    closeLightbox();
+  }
+});
+
+// Buscador.
+search.addEventListener("input", renderList);
+
+// Menú móvil.
+document.getElementById("menuBtn").addEventListener("click", () => {
+  document.getElementById("sidebar").classList.toggle("open");
+});
+
+// Arranque.
+loadArticles();
+
+</script>
+
+</body>
+</html>
